@@ -1,4 +1,4 @@
-=Systems Engineering= 
+=Learn= 
 
 ==System Analysis== 
 
@@ -45,7 +45,7 @@
 * [[Simulation]]
 * [[Symbolic Computation]]
 
-=Software=
+=Code=
 * Programming Languages
 ** [[CPP|C++]]
 ** [[ Dart ]]
@@ -65,14 +65,14 @@
 * [[Tips]]
 * [[Web Programming]]
 
-= Hardware =
+= Build =
 * [[3D Printing]]
 * [[Arduino]]
 * [[Embedded Systems]]
 * [[LEGO MINDSTORMS]]
 * [[Raspberry Pi]]
 
-= Academic =
+= Study =
 * [[Courses]]
 * [[Educational Apps]]
 * [[Publications]]
