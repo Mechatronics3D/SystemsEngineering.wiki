@@ -1,49 +1,42 @@
 =Learn= 
 
-==System Analysis== 
+* System Analysis
+** [[Estimation]]
+** [[Fault Detection and Isolation]]
+** [[Identification]]
+** [[Model Order Reduction]]
+** [[Region of Attraction]]
+** [[Sensitivity Analysis]]
+** [[Stability Analysis]]
+** [[Uncertainty Analysis]]
+* Controller Synthesis Methods
+** [[Backstepping]]
+** [[Convex Optimization]]
+** [[Design Automation]]
+** [[Feedback Linearization]]
+** [[Fault Tolerant Control]]
+** [[Linear Control]]
+** [[Model Predictive Control]]
+** [[Optimal Control]]
+** [[Polynomial Control]]
+** [[Robust Control]]
+** [[Sliding Mode Control]]
+** [[Symbolic Control Design]]
+* Industrial Applications
+** [[Aerospace Systems]]
+** [[Automotive Systems]]
+** [[Industrial Control Systems]]
+** [[Robotics]]
 
-* [[Estimation]]
-* [[Fault Detection and Isolation]]
-* [[Identification]]
-* [[Model Order Reduction]]
-* [[Region of Attraction]]
-* [[Sensitivity Analysis]]
-* [[Stability Analysis]]
-* [[Uncertainty Analysis]]
-
-==Controller Synthesis Methods== 
-* [[Backstepping]]
-* [[Convex Optimization]]
-* [[Design Automation]]
-* [[Feedback Linearization]]
-* [[Fault Tolerant Control]]
-* [[Linear Control]]
-* [[Model Predictive Control]]
-* [[Optimal Control]]
-* [[Polynomial Control]]
-* [[Robust Control]]
-* [[Sliding Mode Control]]
-* [[Symbolic Control Design]]
-
-==Industrial Applications== 
-* [[Aerospace Systems]]
-* [[Automotive Systems]]
-* [[Industrial Control Systems]]
-* [[Robotics]]
-
-==Controller Hardware== 
-* [[Embedded Systems]]
-* [[Parallel Processing]]
-
-==Mathematical Frameworks== 
-* [[Cyber-Physical Systems]]
-* [[Convex Optimization]]
-* [[Dynamic Systems]]
-* [[Hybrid Systems]]
-* [[Machine Learning]]
-* [[Modeling]]
-* [[Simulation]]
-* [[Symbolic Computation]]
+* Mathematical Frameworks
+** [[Cyber-Physical Systems]]
+** [[Convex Optimization]]
+** [[Dynamic Systems]]
+** [[Hybrid Systems]]
+** [[Machine Learning]]
+** [[Modeling]]
+** [[Simulation]]
+** [[Symbolic Computation]]
 
 =Code=
 * Programming Languages
@@ -60,6 +53,7 @@
 * [[3D]]
 * [[Automotive Software]]
 * [[Numerical Computation]]
+* [[Parallel Processing]]
 * [[Software Development]]
 * [[Technical Tools]]
 * [[Tips]]
