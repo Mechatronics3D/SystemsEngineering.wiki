@@ -1,0 +1,8 @@
+= Bookmarks =
+* [http://dimsboiv.uqac.ca/Cours/C2012/8INF802_Hiv12/notes/11_Credible.pdf dimsboiv.uqac.ca/Cours/C2012/8INF802_Hiv12/notes/11_Credible.pdf] 
+* [http://www.agg.ethz.ch/research/physics_based_computer_animation ETH - Applied Geometry Group - Physics-Based Computer Animation] 
+* [http://enlightenengineering.com/index.php enlightenengineering.com/index.php]
+
+= Multibody Dynamics =
+* [http://sbel.wisc.edu/Courses/ME751/2010/ ME 751] 
+* [http://www.sky-engin.jp/en/resources.html Resources | Sky Engineering Laboratory]
