@@ -1,0 +1,6 @@
+= Resources = 
+* [http://www.math.rwth-aachen.de/%7EViktor.Levandovskyy/en/confs.html Conferences] 
+* [http://webmathematica.cc.ioc.ee/webmathematica/NLControl/main/index.html The Nonlinear Control Webpage] 
+* [http://www.symbolicnet.org/toc.html SymbolicNet - Categories] 
+* [http://www.cc.ioc.ee/research_interests.php?fn=Maris&ln=Tonso Control Systems Department] 
+* [http://www.amazon.ca/Nonlinear-Control-Industrial-Evaporation-Systems/dp/981023614X/ref=sr_1_1?s=books&ie=UTF8&qid=1346866520&sr=1-1 Robust Nonlinear Control of Industrial Evaporation Systems: Implementation of Differential Geometric Techniques: Amazon.ca: L. C. To, M. O. Tade, Moses O. Tade: Books]
