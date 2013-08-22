@@ -1,0 +1,12 @@
+= Bookmarks =
+* [http://wiki.grasp.upenn.edu/hst/index.php?n=Main.Verification Hybrid Systems Tools | Main / Verification browse]
+* [http://verifiablerobotics.com/courses/HybridRef.html Hybrid Courses]
+* [http://www.cis.upenn.edu/~alur/NSFSymbolic08/platzer.pdf Symbolic Computations in Hybrid Systems Verification]
+* [http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.70.4296&rep=rep1&type=pdf Computational Techniques for the Verification of Hybrid Systems]
+
+= Piecewise Smooth Systems =
+* [[Piecewise Affine Systems ]]
+* [[Piecewise Polynomial Systems ]]
+
+= Tools =
+* [http://hyness.bu.edu/software/conPAS2.html conPAS2]
