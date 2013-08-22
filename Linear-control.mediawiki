@@ -1,0 +1,2 @@
+= Multivariable Control =
+* [http://dsc.ijs.si/jus.kocijan/ICAD/ Individual Channel Analysis and Design]
