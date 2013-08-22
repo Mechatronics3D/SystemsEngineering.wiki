@@ -1,0 +1,20 @@
+= Bibliography management =
+
+* [http://www.qiqqa.com/ Qiqqa]
+* [http://www.mendeley.com/ Mendeley]
+* [http://www.bibsonomy.org/ Bibsonomy]
+
+= Diagrams =
+* [http://www.yworks.com/en/products_yed_about.html yEd] 
+* [https://www.lucidchart.com/ Lucid Charts]
+* [http://inkscape.org/ Inkscape]
+
+= Presentation =
+* [http://prezi.com/ Prezi]
+* [http://www.slideshare.net/ SlideShare]
+* [https://speakerdeck.com/ Speaker Deck]
+
+= Technical Writing = 
+* [http://www.ctan.org/pkg/pythontex PythonTeX]
+* [http://www.sagemath.org/doc/tutorial/sagetex.html SageTeX]
+* [http://www.stat.uni-muenchen.de/~leisch/Sweave/ Sweave]
