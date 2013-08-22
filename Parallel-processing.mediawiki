@@ -1,0 +1,2 @@
+= Bookmarks =
+* [http://www.seas.gwu.edu/~gparmer/ospert12/bigrt.2012.07.10a.pdf Real-Time Response on Multicore Systems: It is Bigger Than You Think]
