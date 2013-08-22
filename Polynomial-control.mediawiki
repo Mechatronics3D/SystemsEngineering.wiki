@@ -1,0 +1,3 @@
+= Resources =
+* [http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.57.1248 PolyCon report]
+* [http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.50.4887 PolyCon paper]
