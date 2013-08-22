@@ -1,0 +1,13 @@
+= Resources =
+* [http://becs.aalto.fi/en/research/bayes/ekfukf/ BECS / Research / Bayesian Statistical Methods / Downloads / EKF/UKF Toolbox for Matlab] 
+* [http://mlg.eng.cam.ac.uk/pub/ Cambridge Machine Learning Group Publications] 
+* [http://www.cs.unc.edu/%7Ewelch/kalman/ The Kalman Filter] 
+* [http://www.cse.ogi.edu/%7Erudmerwe/ Rudolph van der Merwe's Home Page] 
+* [http://cs.nyu.edu/%7Edsontag/ David Sontag] 
+* [http://research.microsoft.com/en-us/um/people/cmbishop/prml/ Christopher M. Bishop] 
+* [http://www.ics.uci.edu/%7Ewelling/classnotes/classnotes.html Max Welling's Home Page] 
+* [http://sigpromu.org/ SPM: Signal Processing Microelectronics - -] 
+* [http://mlg.eng.cam.ac.uk/pub/ Cambridge Machine Learning Group Publications] 
+* [http://www.math.nus.edu.sg/%7Emattohkc/LogdetPPA.html LogdetPPA -- a MATLAB software for log-determinant SDP] 
+* [http://www.math.kth.se/optsyst/forskning/forskarutbildning/5B5715/ Course homepage - 5B5715 Linear Stochastic Systems vt0 - spring 2007] 
+* [http://www.youtube.com/watch?v=UUgEOSaydyw The Maximum Likelihood Estimator for Variance - YouTube]
