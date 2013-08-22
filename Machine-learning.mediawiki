@@ -1,0 +1,18 @@
+= Machine Learning =
+* [http://www.shadmehrlab.org/Courses/learningtheory.html Courses taught by Prof. Reza Shadmehr: Learning Theory] 
+* [http://ipg.epfl.ch/%7Eseeger/lapmalmainweb/lectures/bml09/ Bayesian Machine Learning: Main Page] 
+* [http://www.youtube.com/playlist?list=PLD0F06AA0D2E8FFBA&feature=plcp Machine Learning - YouTube] 
+* [http://www.stanford.edu/class/cs246/ Stanford CS246: Mining Massive Data Sets (Winter 2012)] 
+* [http://www.youtube.com/playlist?list=PL2A65507F7D725EFB&feature=view_all PURDUE Machine Learning Summer School 2011 - YouTube] 
+* [http://www.seas.harvard.edu/courses/cs281/ CS281: Advanced Machine Learning] 
+* [http://web4.cs.ucl.ac.uk/staff/D.Barber/pmwiki/pmwiki.php?n=Brml.Online David Barber : Brml - Online browse] 
+* [http://cci.mit.edu/ci2012/plenaries/index.html MIT Center for Collective Intelligence] 
+* [http://research.microsoft.com/en-us/um/cambridge/projects/infernet/ Infer.NET] 
+* [http://www.cmlab.csie.ntu.edu.tw/%7Ehsu771217/Pattern%20Recognition%20and%20Machine%20Learning.pdf www.cmlab.csie.ntu.edu.tw/~hsu771217/Pattern Recognition and Machine Learning.pdf] 
+* [http://www.intechopen.com/books/machine_learning Machine Learning | InTechOpen] 
+* [http://webdocs.cs.ualberta.ca/%7Egreiner/C-466/ CMPUT 466/551 Home Page]
+
+= People =
+* [http://research.microsoft.com/en-us/um/people/sumitb/ Sumit Basu]
+* [http://www.cs.ubc.ca/~murphyk/ Kevin Murphy]
+* [http://wikicoursenote.com/wiki/Main_Page Ali Ghodsi]
