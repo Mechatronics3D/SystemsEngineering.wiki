@@ -1,0 +1,67 @@
+= Topics =
+* Introduction
+* Convex Sets
+* Convex Functions
+* Convex Optimization
+** Linear Program
+** Quadratic Program
+** Second Order Cone Program
+** Geometric Program
+** Semidefinite Program
+* Duality
+** KKT Conditions
+* Applications
+** Approximation and Fitting
+** Linear Control
+** Statistical Estimation
+** Geometric Problems
+** Sum of Squares
+* Numerical Algorithms
+** Unconstrained minimization
+** Equality constrained minimization
+** Interior-point methods
+
+= Linear Matrix Inequality =
+* [http://www.stanford.edu/~boyd/lmibook Linear Matrix Inequalities in System and Control Theory]
+= Sum of Squares =
+* [http://math.usask.ca/~marshall/lbgp22.pdf Lower bounds for polynomials using geometric programming]
+* [http://math.usask.ca/~skuhlman/Thesis.pdf POLYNOMIAL OPTIMIZATION AND THE MOMENT PROBLEM]
+
+= Piecewise Affine Functions =
+* [http://www-verimag.imag.fr/~ray/technical_reports/minimizing_convex_functions.pdf An Approach to Direct Minimization of Convex Piecewise Linear Functions]
+
+= Resources =
+* [http://www.convexoptimization.com/ http://www.convexoptimization.com]
+* [http://en.wikipedia.org/wiki/Convex_optimization http://en.wikipedia.org/wiki/Convex_optimization]
+* [http://cosmal.ucsd.edu/~gert/ECE273/CvxOptTutPaper.pdf A Tutorial on Convex Optimization]
+* [http://cosmal.ucsd.edu/~gert/ECE273/hindiTutorial2.pdf A Tutorial on Convex Optimization II: Duality and Interior Point Methods]
+* [http://plato.asu.edu/ftp/sdplib.html Several SDP-codes on problems from SDPLIB]
+* [http://sousalobo.com/thesis/thesis.pdf Robust and Convex Optimization with Applications in Finance]
+* [http://www.stanford.edu/~boyd/lmibook/lmibook.pdf Linear Matrix Inequalities in System and Control Theory]
+* [http://www.stanford.edu/class/ee364/circuits.pdf Problems in VLSI Design]
+* [http://www.stanford.edu/class/ee364/filters.pdf Filter Design]
+* Applications in Communications and Control ([http://www.math.kth.se/optsyst/forskning/forskarutbildning/5B5749/l11.pdf 1]&nbsp;and&nbsp;[http://www.math.kth.se/optsyst/forskning/forskarutbildning/5B5749/l12.pdf 2])
+* [http://orfe.princeton.edu/~rvdb/pdf/talks/pumath/talk.pdf Convex Optimization: Interior-Point Methods and Applications]
+* [http://www.lp-nlp-with-maple.org/ Linear and Nonlinear Programming with Maple]
+
+= Courses =
+* [http://cosmal.ucsd.edu/~gert/ECE273/ Convex Optimization and Applications - ECE273]
+* [http://www.math.kth.se/optsyst/forskning/forskarutbildning/5B5749/info.html Convex Optimization with Engineering Applications]
+* [http://homepages.laas.fr/henrion/courses/lmi08/ LMI Optimization with Applications in Control]
+* [http://www.seas.upenn.edu/~jadbabai/EE605/ese605_S011.html Modern Convex Optimization]
+* [http://cosmal.ucsd.edu/~gert/ECE273/ Convex Optimization and Applications - ECE273]
+* [http://homepages.laas.fr/henrion/courses/lmi08/ LMI Optimization with Applications in Control]
+* [http://www.seas.upenn.edu/~jadbabai/EE605/ese605_S011.html Modern Convex Optimization]
+
+= People =
+* [https://sites.google.com/site/mehdighasemi/ Mehdi Ghasemi]
+
+= Tools =
+* [http://www.stanford.edu/~boyd/cvx/ CVX]
+* [http://users.isy.liu.se/johanl/yalmip/ Yalmip]
+* [http://fewcal.kub.nl/sturm/software/sedumi.html SeDuMi]
+* [http://www.mcs.anl.gov/hs/software/DSDP/ DSDP]
+* [http://spiderman-2.laas.fr/OLOCEP/romuloc/ RoMulOC Toolbox]
+* [http://plato.asu.edu/ftp/sdplib.html Several SDP-codes on problems from SDPLIB]
+* [http://abel.ee.ucla.edu/cvxopt/ CVXOPT (Python)]
+* [http://cvxopt.org/ CVXOPT.org (Python)]
