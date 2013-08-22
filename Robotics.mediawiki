@@ -1,0 +1,33 @@
+= Nonholonomic Robots =
+
+== Lecture Notes ==
+* [http://www.dis.uniroma1.it/~oriolo/cns/cns_slides.pdf Control of Nonholonomic Systems]
+* [http://www.cs.rpi.edu/~trink/Courses/RobotManipulation/lectures/lecture5.pdf Nonholonomic constraint]
+* [http://www.ingvet.kau.se/juerfuch/kurs/amek/prst/11_nhco.pdf Nonholonomic Constraints]
+* [http://cosmos.c.oka-pu.ac.jp/~xxin/papers/Int_journals_pdf/automatica09_authors.pdf Swing-up control based on virtual composite links]
+* [http://www2.cds.caltech.edu/~blochbk/mechanics_and_control/survey/2005-02-07_survey_fullrefs.pdf Nonholonomic Systems]
+* [http://www.ece.ucsb.edu/~hespanha/published/acc-unicycle.pdf Supervisory Control of Nonholonomic Systems]
+* [http://www-sop.inria.fr/members/Pascal.Morin/PapersDR2/itro09.pdf Control of Nonholonomic Mobile Robots Based on the Transverse Function Approach]
+* [http://engineering.dartmouth.edu/~d19943l/papers/phdthesis.pdf Olfati's PhD thesis]
+* [http://alexandria.tue.nl/extra2/200311362.pdf Control of Underactuated Robots]
+* [http://bertinoro2010.dii.unisi.it/ Robotics Doctoral School]
+
+== Books ==
+* [http://homepages.laas.fr/jpl/book-toc.html Robot Motion Planning and Control]
+
+= Hardware =
+
+== Camera ==
+[http://www.trossenrobotics.com/store/c/2655-Pan-and-Tilt.aspx Pan and Tilt] 
+
+[http://www.servocity.com/html/spt200_pan___tilt_system.html SPT200 Pan & Tilt System] 
+
+[http://www.rc-cam.com/index.htm RC-CAM: R/C Model Video Projects and More!] 
+
+[http://www.instructables.com/id/Remote-Controlled-Pan-and-Tilt-Head/ Remote Controlled Pan and Tilt Head] 
+
+[http://www.bilibot.com/ Developer Edition Promotion | The Bilibot Project] 
+
+[http://spectrum.ieee.org/automaton/robotics/diy/willow-garages-turtlebot-proves-that-fancy-robots-can-also-be-cheap Willow Garage's TurtleBot Brings Mobile 3D Mapping and ROS to Your Budget - IEEE Spectrum] 
+
+[http://mega.startupweekend.org/ Mega Startup Weekend | Startup Weeekend with 3 Verticals: Mobile + Gaming + Robots!]
