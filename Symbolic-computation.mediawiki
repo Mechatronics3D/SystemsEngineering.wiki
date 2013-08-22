@@ -1,0 +1,20 @@
+= Maple\MapleSim Publications =
+* [http://www.cybermath.com/Whitepapers/MultibodyDynamics2011_Brussels_Schmitke_Goossens.pdf SYMBOLIC COMPUTATION TECHNIQUES FOR MULTIBODY MODEL DEVELOPMENT AND CODE GENERATION]
+* [http://www.scs-europe.net/conf/ecms2008/ecms2008%20CD/ecms2008%20pdf/ibs-ECMS2008_0120.pdf MODELLING WITH MAPLE AND MAPLESIM]
+* [http://www.maplesoft.com/view.aspx?SF=101409/418184/InverseKinematic_W.pdf Inverse Kinematic Problem Solving]
+* [http://www.buchhandel.de/WebApi1/GetMmo.asp?MmoId=1054512&mmoType=PDF Kane Mechanics]
+* [http://mechatronics.eng.buffalo.edu/publications/journal/HrishiSumitLeeKrovi_ASEE_RoleofAutomatedSymbolicGenerationofEOMtoEnhanceEngineeringEducation.pdf Role of Automated Symbolic Generation of Plant Models in Control Education]
+
+= Nonholonomic Systems =
+* [http://www.dis.uniroma1.it/~oriolo/cns/cns_slides.pdf Oriolo Slides]
+* [http://www.wseas.us/e-library/conferences/2012/Singapore/ICISCISCO/ICISCISCO-30.pdf Tracking performance of 3D articulated mobile manipulator using active force control]
+* [http://www.dis.uniroma1.it/~oriolo/eir/jpl/NonholonomicMotionPlanning_LAAS98211.pdf Nonlinear Motion Planning]
+* [http://www3.ntu.edu.sg/home/edwwang/jnlpapers/Full-state%20tracking%20and%20internal%20dynamics%20of%20nonholonomic%20wheeled%20mobile%20robots.pdf Full state tracking]
+* [http://www.cim.mcgill.ca/~migueltt/ltp/ltp.html Lie Tools Package]
+* [http://www.sysmath.com/jweb_xtkxyfzx/EN/volumn/volumn_1402_abs.shtml ROBUST EXPONENTIAL STABILIZATION OF UNCERTAIN NONHOLONOMIC CHAINED SYSTEMS BASED ON VISUAL FEEDBACK]
+== People ==
+* [http://www.mech.kth.se/~ket/ Karl Erik Thylwe]
+** [http://www.mech.kth.se/~mlesser/html_lib/book.html The Analysis of Complex Mechanical Systems]
+** [http://www.mech.kth.se/~ket/html_lib/modmek.html Modern Multibody Dynamics]
+* [http://mechatronics.eng.buffalo.edu/index.html Venkat Krovi]
+** [http://mechatronics.eng.buffalo.edu/publications/journal/WhiteBhattKrovi_Robotica_DynamicRedundancy.pdf Dynamic redundancy resolution in a nonholonomic wheeled mobile manipulator]
