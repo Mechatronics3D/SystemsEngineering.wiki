@@ -1,0 +1,3 @@
+= Resources =
+* [http://www.caam.rice.edu/%7Emodelreduction/ Model Reduction of Dynamical Systems for Real-Time Control] 
+* [http://modelreduction.com/ Model Order Reduction]
