@@ -1,0 +1,11 @@
+= Main Topics =
+* [[ Automotive Engine ]]
+* [[Electric Vehicles]]
+* [[ Vehicle Dynamics ]]
+
+= Electronics =
+* [[Multicore]]
+* [http://www.eetimes.com/design/automotive-design Automotive Design, Electric Vehicle, Power Train, Automotive Sensor, Automotive Security, MCU, Auotmotive Safety, Security, Automotive Engineering, Hybrid Vehicle | Automotive DesignLine]
+
+= Bookmarks =
+* [http://www.anvarionline.net/wp-content/picture/2012/05/a9012.pdf Iranian car manufacturers]
