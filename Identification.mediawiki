@@ -1,0 +1,9 @@
+=Resources= 
+* [http://www.scribd.com/fcappelli_1/d/50586343-Ljung-L-System-Identification-Theory-for-User?in_collection=3600195 Ljung L - System Identification Theory for User]
+* [http://www.shadmehrlab.org/Courses/learningtheory_files/subspace_book_96.pdf Subspace Identification for Linear Systems]
+
+==Courses== 
+* [http://www.bison.ethz.ch/education/sysid_2011 ETH - Bison System Identification 2011]
+* [http://videolectures.net/slsfs05_bie_slasi/ A Statistical learning approach to subspace identification of dynamical systems]
+==Software== 
+* [http://sisdin.unipv.it/lab/personale/pers_hp/ferrari/HIT_toolbox.php HIT]
