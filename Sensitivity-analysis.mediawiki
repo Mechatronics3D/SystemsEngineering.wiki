@@ -1,0 +1,4 @@
+= Resources =
+* [http://www.mathworks.com/help/toolbox/control/ug/btbx4yo-1.html Sensitivity Analysis (Control System Toolbox™)] 
+* [http://videolectures.net/mlws04_kennedy_absua/ Applications of Bayesian Sensitivity and Uncertainty Analysis to the Statistical Analysis of Computer Simulators for Carbon Dynamics - videolectures.net] 
+* [http://www.sciencedirect.com/science/article/pii/S0954181096000301 ScienceDirect.com - Artificial Intelligence in Engineering - Symbolic propagation and sensitivity analysis in Gaussian Bayesian networks with application to damage assessment]
