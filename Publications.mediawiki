@@ -1,0 +1,11 @@
+* [https://www2.lirmm.fr/lirmm/interne/BIBLI/CDROM/ROB/ Conference papers]
+
+= Conferences =
+* [http://a2c2.org/conferences/acc2014/ ACC 2014]
+
+= Journals =
+* [http://www.journals.elsevier.com/automatica/ Automatica]
+* [http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9 IEEE Transactions on Automatic Control]
+* [http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=87 IEEE Transactions on Control Systems Technology]
+* [http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1099-1239 International Journal of Robust and Nonlinear Control]
+* [http://www.isa.org/Content/NavigationMenu/Products_and_Services/Publishing/ISA_Transactions2/ISA_Transactions.htm ISA Transactions: The Journal of Automation]
