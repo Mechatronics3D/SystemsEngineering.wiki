@@ -3,6 +3,9 @@
 * [[Electric Vehicles]]
 * [[ Vehicle Dynamics ]]
 
+= News =
+* [http://bestsellingcarsblog.com/ Best Selling Cars]
+
 = Electronics =
 * [[Multicore]]
 * [http://www.eetimes.com/design/automotive-design Automotive Design, Electric Vehicle, Power Train, Automotive Sensor, Automotive Security, MCU, Auotmotive Safety, Security, Automotive Engineering, Hybrid Vehicle | Automotive DesignLine]
