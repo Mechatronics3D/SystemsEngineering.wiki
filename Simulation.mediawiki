@@ -10,3 +10,4 @@
 = Simulink =
 * [https://wiki.cites.illinois.edu/wiki/display/MitraResearch/HyLink HyLink]
 * [http://hsver.crhc.illinois.edu/files/manamcheri_thesis2011.pdf Simulink to Hybrid Automata]
+* [http://www.lix.polytechnique.fr/~bouissou/pdf/publications/bouissou_chapoutot_lctes_12.pdf An operational semantics for Simulink's simulation engine]
