@@ -6,3 +6,6 @@
 = Multibody Dynamics =
 * [http://sbel.wisc.edu/Courses/ME751/2010/ ME 751] 
 * [http://www.sky-engin.jp/en/resources.html Resources | Sky Engineering Laboratory]
+
+= Simulink =
+* [https://wiki.cites.illinois.edu/wiki/display/MitraResearch/HyLink HyLink]
