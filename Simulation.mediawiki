@@ -9,3 +9,4 @@
 
 = Simulink =
 * [https://wiki.cites.illinois.edu/wiki/display/MitraResearch/HyLink HyLink]
+* [http://hsver.crhc.illinois.edu/files/manamcheri_thesis2011.pdf Simulink to Hybrid Automata]
