@@ -1,2 +1,6 @@
 = SysML =
 * [http://www.hindawi.com/journals/jcse/2013/485380/ Model Based Control System Design Using SysML, Simulink, and Computer Algebra System]
+
+= Simulink =
+* [http://web.it.kth.se/~axel/papers/2009/MSc-chen-jing.pdf Integration of Mathworks Simulink in a Tool for Model Based Development]
+* [http://www.doc.gold.ac.uk/~mas01vz/dc_shanghai/project_transformation/summary.pdf Report by Vilmos Zsombori]
