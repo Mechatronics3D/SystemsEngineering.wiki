@@ -24,6 +24,8 @@
 = Linear Programming =
 * [https://www.coursera.org/course/linearprogramming Linear and Integer Programming - Coursera]
 * [http://www.lp-nlp-with-maple.org/ Linear Programming with Maple]
+* [http://www.mathworks.com/discovery/linear-programming.html Linear Programming with MATLAB]
+* [http://reference.wolfram.com/mathematica/tutorial/ConstrainedOptimizationLinearProgramming.html Linear Programming with Mathematica]
 
 = Linear Matrix Inequality =
 * [http://www.stanford.edu/~boyd/lmibook Linear Matrix Inequalities in System and Control Theory]
