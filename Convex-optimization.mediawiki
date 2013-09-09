@@ -22,6 +22,7 @@
 ** Interior-point methods
 
 = Linear Programming =
+* [https://www.cs.duke.edu/courses/spring07/cps296.2/papers/LinearProgramming_article.pdf Linear Programming by George Dantzig]
 * [https://www.coursera.org/course/linearprogramming Linear and Integer Programming - Coursera]
 * [http://www.lp-nlp-with-maple.org/ Linear Programming with Maple]
 * [http://www.mathworks.com/discovery/linear-programming.html Linear Programming with MATLAB]
