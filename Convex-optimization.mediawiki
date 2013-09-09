@@ -59,6 +59,7 @@
 * [http://cosmal.ucsd.edu/~gert/ECE273/ Convex Optimization and Applications - ECE273]
 * [http://homepages.laas.fr/henrion/courses/lmi08/ LMI Optimization with Applications in Control]
 * [http://www.seas.upenn.edu/~jadbabai/EE605/ese605_S011.html Modern Convex Optimization]
+* [https://www.cs.duke.edu/courses/spring07/cps296.2/index.html Geometric Programming]
 
 = People =
 * [https://sites.google.com/site/mehdighasemi/ Mehdi Ghasemi]
