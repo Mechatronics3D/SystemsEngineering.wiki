@@ -7,3 +7,6 @@
 * [http://www.cmi.ac.in/~rajarshi/academics/Final%20Semester%20Project%20Report.pdf Automated Translation of MATLAB Simulink/Stateﬂow Models to an Intermediate Format in HyVisual]
 * [ftp://ftp.csl.sri.com/pub/users/shankar/simcheck.pdf SimCheck: An Expressive Type System for Simulink]
 * [http://geneauto.gforge.enseeiht.fr/ Gene-Auto]
+
+= 20-sim =
+* [http://msdl.cs.mcgill.ca/people/mosterman/campam/hlsla07/broenink_pres.pdf A Model-Driven Approach to Embedded Control System Implementation ]
