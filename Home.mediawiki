@@ -31,6 +31,7 @@
 * Mathematical Frameworks
 ** [[Cyber-Physical Systems]]
 ** [[Convex Optimization]]
+** [[Computational Geometry]]
 ** [[Dynamic Systems]]
 ** [[Hybrid Systems]]
 ** [[Machine Learning]]
