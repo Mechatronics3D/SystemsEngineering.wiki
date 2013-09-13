@@ -24,6 +24,7 @@
 = Linear Programming =
 * [https://www.cs.duke.edu/courses/spring07/cps296.2/papers/LinearProgramming_article.pdf Linear Programming by George Dantzig]
 * [https://www.coursera.org/course/linearprogramming Linear and Integer Programming - Coursera]
+* [http://www.sagemath.org/doc/thematic_tutorials/linear_programming.html Linear Programming (Mixed Integer) Sage]
 * [http://www.lp-nlp-with-maple.org/ Linear Programming with Maple]
 * [http://www.mathworks.com/discovery/linear-programming.html Linear Programming with MATLAB]
 * [http://reference.wolfram.com/mathematica/tutorial/ConstrainedOptimizationLinearProgramming.html Linear Programming with Mathematica]
