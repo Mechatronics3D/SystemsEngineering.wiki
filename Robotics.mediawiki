@@ -1,3 +1,11 @@
+= Software Tools =
+* [http://www.maplesoft.com/solutions/engineering/IndustrySolutions/robotics.aspx MapleSim and Robotics]
+* [https://www.youtube.com/channel/UCqpNp43kMZaD2qu57mI5kHw MapleSim Examples]
+* [https://www.modelica.org/ Modelica]
+* [https://www.openmodelica.org/ OpenModelica]
+* [http://www.jmodelica.org/api-docs/usersguide/1.5.0/ch07s04.html JModelica]
+* [https://www.kth.se/polopoly_fs/1.216153!/Menu/general/column-content/attachment/Paredis_10.10.19.pdf SysML and Modelica]
+
 = Nonholonomic Robots =
 
 == Lecture Notes ==
