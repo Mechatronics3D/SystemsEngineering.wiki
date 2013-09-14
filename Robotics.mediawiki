@@ -5,6 +5,7 @@
 * [https://www.openmodelica.org/ OpenModelica]
 * [http://www.jmodelica.org/api-docs/usersguide/1.5.0/ch07s04.html JModelica]
 * [https://www.kth.se/polopoly_fs/1.216153!/Menu/general/column-content/attachment/Paredis_10.10.19.pdf SysML and Modelica]
+* [http://www.youtube.com/watch?v=aAf20JFdTc0 CATIA]
 
 = Nonholonomic Robots =
 
