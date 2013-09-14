@@ -26,16 +26,10 @@
 = Hardware =
 
 == Camera ==
-[http://www.trossenrobotics.com/store/c/2655-Pan-and-Tilt.aspx Pan and Tilt] 
-
-[http://www.servocity.com/html/spt200_pan___tilt_system.html SPT200 Pan & Tilt System] 
-
-[http://www.rc-cam.com/index.htm RC-CAM: R/C Model Video Projects and More!] 
-
-[http://www.instructables.com/id/Remote-Controlled-Pan-and-Tilt-Head/ Remote Controlled Pan and Tilt Head] 
-
-[http://www.bilibot.com/ Developer Edition Promotion | The Bilibot Project] 
-
-[http://spectrum.ieee.org/automaton/robotics/diy/willow-garages-turtlebot-proves-that-fancy-robots-can-also-be-cheap Willow Garage's TurtleBot Brings Mobile 3D Mapping and ROS to Your Budget - IEEE Spectrum] 
-
-[http://mega.startupweekend.org/ Mega Startup Weekend | Startup Weeekend with 3 Verticals: Mobile + Gaming + Robots!]
+* [http://www.trossenrobotics.com/store/c/2655-Pan-and-Tilt.aspx Pan and Tilt] 
+* [http://www.servocity.com/html/spt200_pan___tilt_system.html SPT200 Pan & Tilt System] 
+* [http://www.rc-cam.com/index.htm RC-CAM: R/C Model Video Projects and More!] 
+* [http://www.instructables.com/id/Remote-Controlled-Pan-and-Tilt-Head/ Remote Controlled Pan and Tilt Head] 
+* [http://www.bilibot.com/ Developer Edition Promotion | The Bilibot Project] 
+* [http://spectrum.ieee.org/automaton/robotics/diy/willow-garages-turtlebot-proves-that-fancy-robots-can-also-be-cheap Willow Garage's TurtleBot Brings Mobile 3D Mapping and ROS to Your Budget - IEEE Spectrum] 
+* [http://mega.startupweekend.org/ Mega Startup Weekend]
