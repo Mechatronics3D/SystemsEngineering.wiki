@@ -22,9 +22,11 @@
 ** [[Robust Control]]
 ** [[Sliding Mode Control]]
 ** [[Symbolic Control Design]]
-* Industrial Applications
+
+* Applications
 ** [[Aerospace Systems]]
 ** [[Automotive Systems]]
+** [[Biological Systems]]
 ** [[Industrial Control Systems]]
 ** [[Robotics]]
 
