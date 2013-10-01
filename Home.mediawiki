@@ -27,6 +27,7 @@
 ** [[Aerospace Systems]]
 ** [[Automotive Systems]]
 ** [[Biological Systems]]
+** [[Circuits]]
 ** [[Industrial Control Systems]]
 ** [[Robotics]]
 
