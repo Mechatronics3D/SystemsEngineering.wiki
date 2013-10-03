@@ -24,6 +24,9 @@
 == Books ==
 * [http://homepages.laas.fr/jpl/book-toc.html Robot Motion Planning and Control]
 
+= Bookmarks =
+* [http://nakkaya.com/ Nakkaya]
+
 = Hardware =
 
 == Camera ==
