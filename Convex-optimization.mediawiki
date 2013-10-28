@@ -68,7 +68,7 @@
 = Tools =
 * [http://www.stanford.edu/~boyd/cvx/ CVX]
 * [http://users.isy.liu.se/johanl/yalmip/ Yalmip]
-* [http://fewcal.kub.nl/sturm/software/sedumi.html SeDuMi]
+* [https://github.com/sedumi/sedumi SeDuMi]
 * [http://www.mcs.anl.gov/hs/software/DSDP/ DSDP]
 * [http://spiderman-2.laas.fr/OLOCEP/romuloc/ RoMulOC Toolbox]
 * [http://plato.asu.edu/ftp/sdplib.html Several SDP-codes on problems from SDPLIB]
