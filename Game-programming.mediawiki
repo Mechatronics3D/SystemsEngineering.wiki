@@ -16,6 +16,8 @@
 * [http://staffweb.worc.ac.uk/DrC/Courses%202011-12/COMP3132/JunesTutorials.htm Comp3132 UDK Tutorials]
 
 == Unity3D ==
+* [http://unity3d.com/ Unity3D]
+* [http://unity3d.com/learn Learn with Unity]
 * [http://www.edy.es/dev/vehicle-physics/live-demo/ Edy’s Vehicle Physics live demo]
 
 == C++ ==
