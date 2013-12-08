@@ -33,3 +33,4 @@
 * [http://clouddbs.blogspot.ca/2011/02/how-to-write-html5-game-in-30-days-with.html How to Write an HTML5 Game in 30 Days with JQuery and Python]
 * [http://www-cs-students.stanford.edu/~amitp/gameprog.html Amit’s Game Programming Information]
 * [https://www.youtube.com/watch?v=G0jWMoOEFxc Daniel Pope - Programming physics games with Python and OpenGL]
+* [https://www.youtube.com/watch?v=V1Mku9qi1y0 My big gay adventure. Making, releasing and selling an indie game]
