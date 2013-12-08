@@ -4,9 +4,8 @@
 * [https://wiki.python.org/moin/PythonGameLibraries Python Game Libraries]
 ** [http://www.pygame.org/screenshots.html pygame]
 ** [http://cocos2d.org/ cocos2d]
-
-* [http://python-ogre.org/ Python-Ogre]
 * [http://www.blender.org/features/ Game creation with Blender3D]
+* [http://python-ogre.org/ Python-Ogre]
 
 == WebGL ==
 * [http://html5gameengines.com/ HTML5 game engines – free directory of html5 game engines, frameworks and libraries]
