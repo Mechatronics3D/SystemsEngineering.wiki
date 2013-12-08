@@ -1,6 +1,7 @@
 = Game Engines =
 
 == Python ==
+* [https://wiki.python.org/moin/PythonGameLibraries Python Game Libraries]
 
 == UDK ==
 * [http://www.unrealengine.com/udk/ UDK]
