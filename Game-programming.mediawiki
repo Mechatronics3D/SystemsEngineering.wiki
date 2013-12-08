@@ -1,0 +1,17 @@
+= Game Engines =
+
+== Python ==
+
+== UDK ==
+* [http://www.unrealengine.com/udk/ UDK]
+* [http://wiki.beyondunreal.com/External_UDK_tutorials UDK Tutorials]
+* [http://staffweb.worc.ac.uk/DrC/Courses%202011-12/COMP3132/JunesTutorials.htm Comp3132 UDK Tutorials]
+
+== Unity3D ==
+* [http://www.edy.es/dev/vehicle-physics/live-demo/ Edy’s Vehicle Physics live demo]
+
+== WebGL ==
+* [http://html5gameengines.com/ HTML5 game engines – free directory of html5 game engines, frameworks and libraries]
+* [http://granular.cs.umu.se/browserphysics/ Browser Physics]
+* [http://www.webgl.com/2012/03/webgl-game-demo-cubicvr-physics-vehicle/ WebGL Game Demo – CubicVR Physics Vehicle] 
+* [http://www.youtube.com/watch?feature=endscreen&NR=1&v=KxylQ3W2iqE HTML5 Games with Rob Hawkes of Mozilla - YouTube]
