@@ -6,6 +6,7 @@
 ** [http://arcticpaint.com/projects/rabbyt/ Rabbyt]
 ** [http://cocos2d.org/ cocos2d]
 ** [http://kivy.org/ kivy]
+* [http://codeboje.de/2d-game-engines-python/ 2D game engines]
 * [http://www.blender.org/features/ Game creation with Blender3D]
 * [http://python-ogre.org/ Python-Ogre]
 
