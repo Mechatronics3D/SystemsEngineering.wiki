@@ -2,6 +2,7 @@
 
 == Python ==
 * [https://wiki.python.org/moin/PythonGameLibraries Python Game Libraries]
+* [http://python-ogre.org/ Python-Ogre]
 
 == WebGL ==
 * [http://html5gameengines.com/ HTML5 game engines – free directory of html5 game engines, frameworks and libraries]
