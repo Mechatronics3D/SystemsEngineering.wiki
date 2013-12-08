@@ -27,3 +27,7 @@
 
 == C++ ==
 * [http://www.ogre3d.org/tikiwiki/tiki-index.php?page=Ogreode OgreODE]
+
+= Tutorials =
+* [http://clouddbs.blogspot.ca/2011/02/how-to-write-html5-game-in-30-days-with.html How to Write an HTML5 Game in 30 Days with JQuery and Python]
+* [http://www-cs-students.stanford.edu/~amitp/gameprog.html Amit’s Game Programming Information]
