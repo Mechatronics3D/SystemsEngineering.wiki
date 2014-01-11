@@ -38,6 +38,8 @@
 
 == SymPy ==
 * [https://github.com/sympy/sympy/wiki/SymPy-vs.-Sage SymPy vs Sage]
+== IPython ==
+* [http://stackoverflow.com/questions/18823779/ipython-notebook-and-mathjax-labeled-equations Equation numbers in IPython]
 
 = Web =
 * [https://www.djangoproject.com/ Django]
