@@ -52,7 +52,6 @@
 ** [[ MATLAB ]]
 ** [[ Maple ]]
 ** [[ Python ]]
-** [[Sage]]
 ** [[Scilab]]
 * [[3D]]
 * [[Automotive Software]]
