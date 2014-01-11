@@ -36,6 +36,9 @@
 = Packages =
 * [http://code.google.com/p/mpmath/ mpMath]
 
+== SymPy ==
+* [https://github.com/sympy/sympy/wiki/SymPy-vs.-Sage SymPy vs Sage]
+
 = Web =
 * [https://www.djangoproject.com/ Django]
 * [http://pinaxproject.com/ Pinax]
