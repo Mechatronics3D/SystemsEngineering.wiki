@@ -45,6 +45,7 @@
 
 == Matplotlib ==
 * [http://stackoverflow.com/questions/19862587/plot-convert-an-expression-coming-from-sympy-taylor-series-with-matplotlib Plotting SymPy functions]
+* [http://www.loria.fr/~rougier/teaching/matplotlib/ Matplotlib Tutorial]
 
 = Web =
 * [https://www.djangoproject.com/ Django]
