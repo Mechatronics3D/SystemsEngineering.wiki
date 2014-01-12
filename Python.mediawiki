@@ -43,6 +43,9 @@
 == IPython ==
 * [http://stackoverflow.com/questions/18823779/ipython-notebook-and-mathjax-labeled-equations Equation numbers in IPython]
 
+== Matplotlib ==
+* [http://stackoverflow.com/questions/19862587/plot-convert-an-expression-coming-from-sympy-taylor-series-with-matplotlib Plotting SymPy functions]
+
 = Web =
 * [https://www.djangoproject.com/ Django]
 * [http://pinaxproject.com/ Pinax]
