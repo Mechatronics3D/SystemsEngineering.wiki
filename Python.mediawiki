@@ -36,6 +36,8 @@
 = Packages =
 * [http://code.google.com/p/mpmath/ mpMath]
 
+== Numpy ==
+* [http://mathesaurus.sourceforge.net/matlab-numpy.html Numpy for MATLAB users]
 == SymPy ==
 * [http://nbviewer.ipython.org/github/jrjohansson/scientific-python-lectures/blob/master/Lecture-5-Sympy.ipynb SymPy tutorial]
 * [http://nbviewer.ipython.org/github/ipython/ipython/blob/master/examples/notebooks/SymPy%20Examples.ipynb SymPy Tutorial]
