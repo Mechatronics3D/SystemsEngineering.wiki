@@ -37,6 +37,7 @@
 * [http://code.google.com/p/mpmath/ mpMath]
 
 == SymPy ==
+* [http://nbviewer.ipython.org/github/jrjohansson/scientific-python-lectures/blob/master/Lecture-5-Sympy.ipynb SymPy tutorial]
 * [https://github.com/sympy/sympy/wiki/SymPy-vs.-Sage SymPy vs Sage]
 == IPython ==
 * [http://stackoverflow.com/questions/18823779/ipython-notebook-and-mathjax-labeled-equations Equation numbers in IPython]
