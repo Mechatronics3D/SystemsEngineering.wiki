@@ -69,6 +69,7 @@
 * [[Embedded Systems]]
 * [[LEGO MINDSTORMS]]
 * [[Raspberry Pi]]
+* [[Robotics]]
 
 = Study =
 * [[Courses]]
