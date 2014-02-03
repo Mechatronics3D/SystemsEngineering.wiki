@@ -11,6 +11,7 @@
 * [http://www.cmlab.csie.ntu.edu.tw/%7Ehsu771217/Pattern%20Recognition%20and%20Machine%20Learning.pdf www.cmlab.csie.ntu.edu.tw/~hsu771217/Pattern Recognition and Machine Learning.pdf] 
 * [http://www.intechopen.com/books/machine_learning Machine Learning | InTechOpen] 
 * [http://webdocs.cs.ualberta.ca/%7Egreiner/C-466/ CMPUT 466/551 Home Page]
+* [http://web.engr.illinois.edu/~khashab2/learn.html A summary of the algorithms]
 
 = People =
 * [http://research.microsoft.com/en-us/um/people/sumitb/ Sumit Basu]
