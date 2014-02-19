@@ -23,6 +23,16 @@
 = News =
 * [http://www.roboticsbusinessreview.com/ Robotics Business Review]
 
+= Companies =
+== Ontario ==
+* [http://www.clearpathrobotics.com/ Clearpath Robotics]
+* [http://www.aeryon.com/ Aeryon]
+* [http://www.2grobotics.com/ 2G Robotics]
+* [http://www.aemksystems.com/ AEMK Systems]
+* [https://www.facebook.com/HockeyRobotics Hockey Robotics]
+* [http://www.leiteautomation.on.ca/ Leite Automation]
+
+
 = Nonholonomic Robots =
 
 == Lecture Notes ==
