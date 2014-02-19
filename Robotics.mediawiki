@@ -20,6 +20,9 @@
 * [http://gazebosim.org/wiki/CloudSim CloudSim]
 * [http://wiki.ros.org/ ROS]
 
+= News =
+* [http://www.roboticsbusinessreview.com/ Robotics Business Review]
+
 = Nonholonomic Robots =
 
 == Lecture Notes ==
