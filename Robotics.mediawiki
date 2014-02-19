@@ -31,7 +31,7 @@
 * [http://www.aemksystems.com/ AEMK Systems]
 * [https://www.facebook.com/HockeyRobotics Hockey Robotics]
 * [http://www.leiteautomation.on.ca/ Leite Automation]
-
+* [http://www.techtriangle.ca/en/industrysectors/Automation---Robotics.asp Tech Triangle]
 
 = Nonholonomic Robots =
 
