@@ -35,7 +35,6 @@
 ** [[Cyber-Physical Systems]]
 ** [[Convex Optimization]]
 ** [[Computational Geometry]]
-** [[Differential Algebraic Equations]]
 ** [[Dynamic Systems]]
 ** [[Hybrid Systems]]
 ** [[Machine Learning]]
