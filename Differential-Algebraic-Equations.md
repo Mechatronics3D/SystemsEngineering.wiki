@@ -10,4 +10,4 @@
 
 ## People
 * [François E. Cellier](http://www.inf.ethz.ch/personal/fcellier/index_engl.html)
-* [Costas C. Pantelides](http://www.imperial.ac.uk/AP/faces/pages/read/Home.jsp?person=c.pantelides)
+* [Costas Constantinos Pantelides](http://www.imperial.ac.uk/AP/faces/pages/read/Home.jsp?person=c.pantelides)
