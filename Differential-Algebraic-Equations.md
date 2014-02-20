@@ -9,5 +9,5 @@
 * [The online use of first-principles models in process operations: review, current status and future needs](http://www.nt.ntnu.no/users/skoge/prost/proceedings/cpc8-focapo-2012/data/papers/082.pdf)
 
 ## People
-[François E. Cellier](http://www.inf.ethz.ch/personal/fcellier/index_engl.html)
-[Costas C. Pantelides](http://www.imperial.ac.uk/AP/faces/pages/read/Home.jsp?person=c.pantelides)
+* [François E. Cellier](http://www.inf.ethz.ch/personal/fcellier/index_engl.html)
+* [Costas C. Pantelides](http://www.imperial.ac.uk/AP/faces/pages/read/Home.jsp?person=c.pantelides)
