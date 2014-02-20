@@ -10,6 +10,7 @@
 
 ## Circuits
 * [Consistent initial values for DAE systems in circuit simulation](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=543757E81951AB5864C20881F9BF80E7?doi=10.1.1.31.1458&rep=rep1&type=pdf)
+
 ## People
 * [François E. Cellier](http://www.inf.ethz.ch/personal/fcellier/index_engl.html)
 * [Costas Constantinos Pantelides](http://www.imperial.ac.uk/AP/faces/pages/read/Home.jsp?person=c.pantelides)
