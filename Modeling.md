@@ -10,6 +10,7 @@
 * [Equation-Based Object-Oriented Languages for Acausal Modeling and Simulation](http://embedded.eecs.berkeley.edu/eecsx44/lectures/berkeley-eecs-course-144-244-modelica-dae-part-1.pdf)
 * [Algorithms for Solving Higher Index DAEs](http://embedded.eecs.berkeley.edu/eecsx44/lectures/berkeley-eecs-course-144-244-modelica-dae-part-2.pdf)
 * [Numerical Solution of Differential-Algebraic Equations](http://reference.wolfram.com/mathematica/tutorial/NDSolveDAE.html)
+* [A Combined Structural-Algebraic Approach for the Regularization of Coupled Systems of DAEs](http://www3.math.tu-berlin.de/preprints/files/SchS13_ppt.pdf)
 
 ## Courses
 * [Fundamental Algorithms for System Modeling, Analysis, and Optimization](http://embedded.eecs.berkeley.edu/eecsx44/)
