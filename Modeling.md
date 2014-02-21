@@ -9,6 +9,7 @@
 * [The online use of first-principles models in process operations: review, current status and future needs](http://www.nt.ntnu.no/users/skoge/prost/proceedings/cpc8-focapo-2012/data/papers/082.pdf)
 * [Equation-Based Object-Oriented Languages for Acausal Modeling and Simulation](http://embedded.eecs.berkeley.edu/eecsx44/lectures/berkeley-eecs-course-144-244-modelica-dae-part-1.pdf)
 * [Algorithms for Solving Higher Index DAEs](http://embedded.eecs.berkeley.edu/eecsx44/lectures/berkeley-eecs-course-144-244-modelica-dae-part-2.pdf)
+* [Numerical Solution of Differential-Algebraic Equations](http://reference.wolfram.com/mathematica/tutorial/NDSolveDAE.html)
 
 ## Courses
 * [Fundamental Algorithms for System Modeling, Analysis, and Optimization](http://embedded.eecs.berkeley.edu/eecsx44/)
