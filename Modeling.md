@@ -18,6 +18,7 @@
 ## People
 * [François E. Cellier](http://www.inf.ethz.ch/personal/fcellier/index_engl.html)
 * [Costas Constantinos Pantelides](http://www.imperial.ac.uk/AP/faces/pages/read/Home.jsp?person=c.pantelides)
+* [Andreas Steinbrecher](http://page.math.tu-berlin.de/~anst/index_e.html)
 
 ## SysML
 * [Model Based Control System Design Using SysML, Simulink, and Computer Algebra System](http://www.hindawi.com/journals/jcse/2013/485380/)
