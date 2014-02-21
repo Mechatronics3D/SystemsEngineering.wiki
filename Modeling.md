@@ -12,15 +12,15 @@
 * [François E. Cellier](http://www.inf.ethz.ch/personal/fcellier/index_engl.html)
 * [Costas Constantinos Pantelides](http://www.imperial.ac.uk/AP/faces/pages/read/Home.jsp?person=c.pantelides)
 
-# SysML
+## SysML
 * [Model Based Control System Design Using SysML, Simulink, and Computer Algebra System](http://www.hindawi.com/journals/jcse/2013/485380/)
 
-# Simulink 
+## Simulink 
 * [Integration of Mathworks Simulink in a Tool for Model Based Development](http://web.it.kth.se/~axel/papers/2009/MSc-chen-jing.pdf)
 * [Report by Vilmos Zsombori](http://www.doc.gold.ac.uk/~mas01vz/dc_shanghai/project_transformation/summary.pdf)
 * [Automated Translation of MATLAB Simulink/Stateﬂow Models to an Intermediate Format in HyVisual](http://www.cmi.ac.in/~rajarshi/academics/Final%20Semester%20Project%20Report.pdf)
 * [SimCheck: An Expressive Type System for Simulink](ftp://ftp.csl.sri.com/pub/users/shankar/simcheck.pdf)
 * [Gene-Auto](http://geneauto.gforge.enseeiht.fr/)
 
-# 20-sim 
+## 20-sim 
 * [A Model-Driven Approach to Embedded Control System Implementation ](http://msdl.cs.mcgill.ca/people/mosterman/campam/hlsla07/broenink_pres.pdf)
