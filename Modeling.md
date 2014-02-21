@@ -7,6 +7,8 @@
 * [A Structured Model Language for Large Continuous Systems](http://www.control.lth.se/Publication/elm78dis.html)
 * [Modeling of Multibody Systems with the Object-Oriented Modeling Language Dymola](http://www.inf.ethz.ch/personal/fcellier/Pubs/BG/nld_96.pdf)
 * [The online use of first-principles models in process operations: review, current status and future needs](http://www.nt.ntnu.no/users/skoge/prost/proceedings/cpc8-focapo-2012/data/papers/082.pdf)
+* [Equation-Based Object-Oriented Languages for Acausal Modeling and Simulation](http://embedded.eecs.berkeley.edu/eecsx44/lectures/berkeley-eecs-course-144-244-modelica-dae-part-1.pdf)
+* [Algorithms for Solving Higher Index DAEs](http://embedded.eecs.berkeley.edu/eecsx44/lectures/berkeley-eecs-course-144-244-modelica-dae-part-2.pdf)
 
 ## Courses
 * [Fundamental Algorithms for System Modeling, Analysis, and Optimization](http://embedded.eecs.berkeley.edu/eecsx44/)
