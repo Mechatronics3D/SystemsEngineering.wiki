@@ -4,3 +4,4 @@
 
 # Model Order Reduction
 * [System Reduction for Nanoscale IC Design (SyreNe)](http://www.tu-chemnitz.de/mathematik/syrene/teilpro/teil3.php?lang=en)
+* [The PABTEC Algorithm for Passivity-Preserving Model Reduction of Circuit Equations](http://www.math.uni-hamburg.de/home/reis/ReiSty10_MTNS.pdf)
