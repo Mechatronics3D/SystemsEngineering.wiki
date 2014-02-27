@@ -9,6 +9,7 @@
 * [http://robohub.org/ros-101-intro-to-the-robot-operating-system/ ROS 101]
 * [http://www.youtube.com/channel/UC9ntqYT5n2jWZOYAkS4sypw/videos ROS on YouTube]
 * [http://www.mathworks.com/hardware-support/robot-operating-system.html ROS support from MATLAB]
+* [http://books.google.ca/books?id=2ZL9AAAAQBAJ Learning ROS for Robotics Programming]
 
 = Tools =
 * [http://www.maplesoft.com/solutions/engineering/IndustrySolutions/robotics.aspx MapleSim and Robotics]
