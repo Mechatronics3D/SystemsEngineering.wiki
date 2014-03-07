@@ -1,3 +1,7 @@
+= Modelica =
+* [http://www.ep.liu.se/ecp/076/048/ecp12076048.pdf A Modelica Library for Industrial Control Systems]
+* [https://github.com/dietmarw/IndustrialControlSystems A Modelica Library for Industrial Control Systems]
+
 = Bookmarks =
 * [http://www.aspentech.com/core/aspen-dmcplus.cfm Aspen DMCplus® - AspenTech] 
 * [http://www.engin.umich.edu/%7Ecre/ Chemical Reaction Engineering: Fogler & Gurmen] 
