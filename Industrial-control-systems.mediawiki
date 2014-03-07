@@ -2,6 +2,7 @@
 * [http://www.ep.liu.se/ecp/076/048/ecp12076048.pdf A Modelica Library for Industrial Control Systems]
 * [https://github.com/dietmarw/IndustrialControlSystems A Modelica Library for Industrial Control Systems]
 * [https://github.com/modelica/PowerSystems A Modelica Library for Power Systems]
+* [http://www.inf.ethz.ch/personal/fcellier/Soft/Soft_index_engl.html Modelica libraries]
 
 = Bookmarks =
 * [http://www.aspentech.com/core/aspen-dmcplus.cfm Aspen DMCplus® - AspenTech] 
