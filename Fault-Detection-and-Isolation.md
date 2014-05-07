@@ -6,6 +6,9 @@
 # Talks
 - [Fault Detection and Diagnosis in Engineering Systems](https://www.lehigh.edu/~eus204/workshop/fcw/talks/Gertler_talk.pdf)
 
+# Courses
+- [Fault Detection and Diagnosis in Dynamic Systems](http://users.encs.concordia.ca/~ymzhang/courses/FDD/)
+
 # People
 - [Janos Gertler](http://teal.gmu.edu/faculty_info/gertler.html)
 
