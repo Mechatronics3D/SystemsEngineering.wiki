@@ -6,7 +6,7 @@
 # Papers 
 * [Addressing the Myths of Model Predictive Control (MPC)](http://www.automation.com/automation-news/article/addressing-the-myths-of-model-predictive-control-mpc)
 * [Model Predictive Control: A Survey](http://portfolio.eng.usyd.edu.au/AMME4500/mpc_survey.pdf)
-* The Development of Model Predictive Control in Automotive Industry: A Survey (see the attachment)
+* The Development of Model Predictive Control in Automotive Industry: A Survey
 * [Robust Model Predictive Control: A Survey](http://www8.cs.umu.se/research/ifor/dl/survey-robust-mpc.pdf)
 * [MPC: A Convex Optimization Approach](http://www.stanford.edu/class/archive/ee/ee392m/ee392m.1056/Lecture14_MPC.pdf)
 
