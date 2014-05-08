@@ -1,10 +1,40 @@
-# Books
-* [Model Predictive Control: Theory and Design](http://www.nobhillpublishing.com/)
-
 # Resources
 * [Interval based MPC](http://hs.informatik.uni-oldenburg.de/swim2012/program/talks/005_swim2012_rauh_a.pdf)
-* [Model Predictive Control - Book](http://www.intechopen.com/books/model-predictive-control)
+* [Learning based MPC](http://ieor.berkeley.edu/~aaswani/lbmpc.html)
 * [Economic and Distributed Model Predictive Control of Nonlinear Systems](http://pdclab.seas.ucla.edu/Publications/PhD_Dissertation/Mohsen_heidarinejad_PhD_Dissertation.pdf)
 
-# Tools 
-* [Multi-Parametric Toolbox](http://control.ee.ethz.ch/~mpt/3/)
+# Papers 
+* [Addressing the Myths of Model Predictive Control (MPC)](http://www.automation.com/automation-news/article/addressing-the-myths-of-model-predictive-control-mpc)
+* [Model Predictive Control: A Survey](http://portfolio.eng.usyd.edu.au/AMME4500/mpc_survey.pdf)
+* The Development of Model Predictive Control in Automotive Industry: A Survey (see the attachment)
+* [Robust Model Predictive Control: A Survey](http://www8.cs.umu.se/research/ifor/dl/survey-robust-mpc.pdf)
+* [MPC: A Convex Optimization Approach](http://www.stanford.edu/class/archive/ee/ee392m/ee392m.1056/Lecture14_MPC.pdf)
+
+# Presentations
+* [Model Predictive Control: A History](http://www.sme.org/uploadedfiles/events/annual_conference/2012/qin-badgwell.pdf) (a good perspective of who provides MPC control for the process industry)
+
+# Lectures
+* [Convex Optimization II: MPC - Stephen Boyd - Stanford](https://www.youtube.com/watch?v=1A734g96Npk)
+* [MPC by Zico Kolter - Carnegie Melon](https://www.youtube.com/watch?v=1nfl6OM32-4)
+
+# Courses
+* [Model Predictive Control - Gabriele Pannocchia - Italy](http://www.centropiaggio.unipi.it/course/course-model-predictive-control.html)
+* 
+# Tools
+* [MPT Toolbox](http://control.ee.ethz.ch/~mpt/3/)
+* [MPC Toolbox](http://www.mathworks.com/help/mpc/index.html)
+* [MOBY-DIC Toolbox: MPC on FPGA](http://ncas.dibe.unige.it/software/MOBY-DIC_Toolbox/MOBY-DIC_Toolbox_Documentation/doc/html/index.html)
+* [OnRAMP: Honeywell MPC controller for diesel engines](https://www.honeywellonramp.com/Pages/default.aspx)
+* [APmonitor](http://apmonitor.com/)
+* [ACADO](http://sourceforge.net/p/acado/wiki/Home/)
+* [jMPC](http://www.i2c2.aut.ac.nz/Resources/Software/jMPCToolbox.html)
+* [muAO-MPC](http://ifatwww.et.uni-magdeburg.de/syst/muAO-MPC/)
+
+# Books
+* [MPC for Linear and Hybrid Systems](http://www.mpc.berkeley.edu/mpc-course-material)
+* [Model Predictive Control: Theory and Design](http://www.nobhillpublishing.com/)
+* [Model Predictive Control - Book](http://www.intechopen.com/books/model-predictive-control)
+
+# People
+* [Prashant Mhaskar - McMaster](http://chemeng.mcmaster.ca/faculty/prashant-mhaskar)
+* [Francesco Borelli - Berkeley](http://www.me.berkeley.edu/faculty/borrelli/)
