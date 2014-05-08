@@ -11,7 +11,7 @@
 * [MPC: A Convex Optimization Approach](http://www.stanford.edu/class/archive/ee/ee392m/ee392m.1056/Lecture14_MPC.pdf)
 
 # Presentations
-* [Model Predictive Control: A History](http://www.sme.org/uploadedfiles/events/annual_conference/2012/qin-badgwell.pdf) (a good perspective of who provides MPC control for the process industry)
+* [Model Predictive Control: A History](http://www.sme.org/uploadedfiles/events/annual_conference/2012/qin-badgwell.pdf)
 
 # Lectures
 * [Convex Optimization II: MPC - Stephen Boyd - Stanford](https://www.youtube.com/watch?v=1A734g96Npk)
