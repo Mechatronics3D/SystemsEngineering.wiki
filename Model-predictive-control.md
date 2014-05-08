@@ -35,6 +35,8 @@
 * [Model Predictive Control: Theory and Design](http://www.nobhillpublishing.com/)
 * [Model Predictive Control - Book](http://www.intechopen.com/books/model-predictive-control)
 
+# Theses and Dissertations
+* [Model-based predictive control using Modelica and open source components](http://www.diva-portal.org/smash/get/diva2:347985/FULLTEXT01.pdf)
 # People
 * [Prashant Mhaskar - McMaster](http://chemeng.mcmaster.ca/faculty/prashant-mhaskar)
 * [Francesco Borelli - Berkeley](http://www.me.berkeley.edu/faculty/borrelli/)
