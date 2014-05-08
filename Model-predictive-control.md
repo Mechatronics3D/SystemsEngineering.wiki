@@ -39,6 +39,7 @@
 # Theses and Dissertations
 * [Model-based predictive control using Modelica and open source components](http://www.diva-portal.org/smash/get/diva2:347985/FULLTEXT01.pdf)
 * [Model Predictive Control of Hybrid Systems: Stability and Robustness](http://www.cs.ele.tue.nl/mlazar/mlazar_phdthesis.pdf)
+
 # People
 * [Prashant Mhaskar - McMaster](http://chemeng.mcmaster.ca/faculty/prashant-mhaskar)
 * [Francesco Borelli - Berkeley](http://www.me.berkeley.edu/faculty/borrelli/)
