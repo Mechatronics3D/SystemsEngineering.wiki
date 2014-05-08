@@ -45,3 +45,4 @@
 # People
 * [Prashant Mhaskar - McMaster](http://chemeng.mcmaster.ca/faculty/prashant-mhaskar)
 * [Francesco Borelli - Berkeley](http://www.me.berkeley.edu/faculty/borrelli/)
+* [HD-MPC](http://www.ict-hd-mpc.eu/)
