@@ -12,6 +12,7 @@
 
 # Presentations
 * [Model Predictive Control: A History](http://www.sme.org/uploadedfiles/events/annual_conference/2012/qin-badgwell.pdf)
+* [HD_MPC Workshop](http://www.ict-hd-mpc.eu/workshop/HD-MPC_Workshop_Diehl.pdf)
 
 # Lectures
 * [Convex Optimization II: MPC - Stephen Boyd - Stanford](https://www.youtube.com/watch?v=1A734g96Npk)
