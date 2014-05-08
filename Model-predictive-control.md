@@ -19,7 +19,7 @@
 
 # Courses
 * [Model Predictive Control - Gabriele Pannocchia - Italy](http://www.centropiaggio.unipi.it/course/course-model-predictive-control.html)
-* 
+
 # Tools
 * [MPT Toolbox](http://control.ee.ethz.ch/~mpt/3/)
 * [MPC Toolbox](http://www.mathworks.com/help/mpc/index.html)
