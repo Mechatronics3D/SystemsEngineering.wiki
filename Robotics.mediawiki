@@ -1,3 +1,6 @@
+= Cloud Robotics =
+* [http://goldberg.berkeley.edu/cloud-robotics/ Cloud Robotics at Berkeley]
+
 = Modeling =
 * [http://page.math.tu-berlin.de/~anst/Forschung/MBS/index_e.html Simulation and Control of Multibody Systems]
 
