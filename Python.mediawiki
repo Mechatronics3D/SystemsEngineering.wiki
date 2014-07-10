@@ -54,6 +54,7 @@
 * [http://jleny.wordpress.com/2009/12/31/python-control-libraries/ Python Control Libraries]
 * [http://www.siue.edu/~rkrauss/python_intro.html Python Module for System Dynamics and Controls]
 * [http://apmonitor.com/wiki/index.php/Main/PythonApp APMonitor]
+* [http://picos.zib.de/ Picos - very much like YALMIP]
 
 = Web =
 * [https://www.djangoproject.com/ Django]
