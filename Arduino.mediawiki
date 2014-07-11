@@ -78,6 +78,7 @@
 ## [http://www.hacktronics.com/Arduino/Arduino-Case/flypage.tpl.html Case][http://www.hacktronics.com/Arduino/Arduino-Case/flypage.tpl.html  (][http://www.hacktronics.com/Arduino/Arduino-Case/flypage.tpl.html Hacktronics][http://www.hacktronics.com/Arduino/Arduino-Case/flypage.tpl.html )]
 
 = Projects =
+# [https://www.hackster.io Hackster]
 # [http://hacknmod.com/hack/top-40-arduino-projects-of-the-web/ Top][http://hacknmod.com/hack/top-40-arduino-projects-of-the-web/  40 ][http://hacknmod.com/hack/top-40-arduino-projects-of-the-web/ Projects]
 # [http://www.adafruit.com/blog/2009/06/05/diy-air-quality-monitoring/ Air][http://www.adafruit.com/blog/2009/06/05/diy-air-quality-monitoring/  ][http://www.adafruit.com/blog/2009/06/05/diy-air-quality-monitoring/ Quality][http://www.adafruit.com/blog/2009/06/05/diy-air-quality-monitoring/  ][http://www.adafruit.com/blog/2009/06/05/diy-air-quality-monitoring/ Monitoring]
 # [http://www.robotshop.com/ProductInfo.aspx?pc=rb-rbo-33 Tracked][http://www.robotshop.com/ProductInfo.aspx?pc=rb-rbo-33  ][http://www.robotshop.com/ProductInfo.aspx?pc=rb-rbo-33 Robot]
