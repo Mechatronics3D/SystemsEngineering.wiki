@@ -1,6 +1,7 @@
 = Hardware =
 
 == Arduino ==
+# [http://punchthrough.com/bean/ LightBlue Bean]
 # [http://arduino.cc/en/Main/ArduinoBoardUno Uno]
 ## [http://wiki.hackspace.org.uk/wiki/Project:UACs Parts][http://wiki.hackspace.org.uk/wiki/Project:UACs  ][http://wiki.hackspace.org.uk/wiki/Project:UACs List]
 # [http://arduino.cc/en/Main/ArduinoBoardUno Uno][http://arduino.cc/en/Main/ArduinoBoardUno  ][http://arduino.cc/en/Main/ArduinoBoardUno SMD]
