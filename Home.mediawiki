@@ -65,7 +65,7 @@
 
 = Build =
 * [[3D Printing]]
-* [[Arduino]]
+* [https://github.com/wikihub/eduwiki/wiki/Arduino Arduino]
 * [[Electric Cars]]
 * [[Embedded Systems]]
 * [[LEGO MINDSTORMS]]
