@@ -3,5 +3,5 @@
 * [http://htpcbuild.com/hardware/standalone-htpc-build/raspberry-pi-htpc/ Raspberry Pi HTPC]
 * [http://wiki.xbmc.org/index.php?title=Raspberry_Pi XBMC]
 * [http://xbian.org/ XBian]
-* [http://raspberry.io/projects/view/arduino-pi/ Raspberry Pi IO]
+* [http://raspberry.io/projects/view/arduino-pi/ RaspberryPi io]
 * [http://raspberry.io/projects/view/arduino-pi/ Arduino Pi]
