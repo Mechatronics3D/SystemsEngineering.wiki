@@ -1,6 +1,9 @@
 Control Systems
 ===============
 * [Introduction to Robotics](http://theopenacademy.com/content/introduction-robotics)
+* [Dynamic Systems and Control](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-241j-dynamic-systems-and-control-spring-2011/)
+
+
 
 Programming Languages
 =====================
