@@ -15,6 +15,7 @@ Control Systems
     * [Dynamic Programming and Stochastic Control](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-231-dynamic-programming-and-stochastic-control-fall-2011/)
     * [Aircraft Stability and Control](http://ocw.mit.edu/courses/aeronautics-and-astronautics/16-333-aircraft-stability-and-control-fall-2004/)
     * [Estimation and Control of Aerospace Systems](http://ocw.mit.edu/courses/aeronautics-and-astronautics/16-30-estimation-and-control-of-aerospace-systems-spring-2004/)
+    * [Modeling and Simulation of Dynamic Systems](http://ocw.mit.edu/courses/mechanical-engineering/2-141-modeling-and-simulation-of-dynamic-systems-fall-2006/)
 
 
 
