@@ -15,3 +15,5 @@
 # Industrial Applications
 
 ## Valve Stiction Detection
+- [Detection of Stiction in Control Valves](http://www.diva-portal.org/smash/get/diva2:347745/FULLTEXT01.pdf)
+- [Attachment](http://www.diva-portal.org/smash/get/diva2:347745/ATTACHMENT01.pdf)
