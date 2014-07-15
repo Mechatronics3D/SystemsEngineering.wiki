@@ -1,7 +1,7 @@
 Control Systems
 ===============
 * [Introduction to Robotics](http://theopenacademy.com/content/introduction-robotics)
-* OCW
+* MIT OCW
     * [Dynamic Systems and Control](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-241j-dynamic-systems-and-control-spring-2011/)
     * [Nonlinear Control](http://ocw.mit.edu/courses/mechanical-engineering/2-003-modeling-dynamics-and-control-i-spring-2005/study-materials/nonlinear_cont/)
     * [Process Dynamics, Operations and Control](http://ocw.mit.edu/courses/chemical-engineering/10-450-process-dynamics-operations-and-control-spring-2006/)
@@ -16,8 +16,8 @@ Control Systems
     * [Aircraft Stability and Control](http://ocw.mit.edu/courses/aeronautics-and-astronautics/16-333-aircraft-stability-and-control-fall-2004/)
     * [Estimation and Control of Aerospace Systems](http://ocw.mit.edu/courses/aeronautics-and-astronautics/16-30-estimation-and-control-of-aerospace-systems-spring-2004/)
     * [Modeling and Simulation of Dynamic Systems](http://ocw.mit.edu/courses/mechanical-engineering/2-141-modeling-and-simulation-of-dynamic-systems-fall-2006/)
-
-
+    * [Dynamics of Nonlinear Systems](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-243j-dynamics-of-nonlinear-systems-fall-2003/)
+* [Nonlinear Systems](http://inst.eecs.berkeley.edu/~ee222/sp13/)
 
 Programming Languages
 =====================
