@@ -17,7 +17,9 @@ Control Systems
     * [Estimation and Control of Aerospace Systems](http://ocw.mit.edu/courses/aeronautics-and-astronautics/16-30-estimation-and-control-of-aerospace-systems-spring-2004/)
     * [Modeling and Simulation of Dynamic Systems](http://ocw.mit.edu/courses/mechanical-engineering/2-141-modeling-and-simulation-of-dynamic-systems-fall-2006/)
     * [Dynamics of Nonlinear Systems](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-243j-dynamics-of-nonlinear-systems-fall-2003/)
-* [Nonlinear Systems](http://inst.eecs.berkeley.edu/~ee222/sp13/)
+* Berkeley
+    * [Nonlinear Systems](http://inst.eecs.berkeley.edu/~ee222/sp13/)
+    * [Control of Nonlinear Dynamic Systems](http://www.me.berkeley.edu/ME237/ControlOfNonlinearDynamicSystems.pdf)
 
 Programming Languages
 =====================
