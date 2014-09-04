@@ -1,0 +1,35 @@
+= Modelica =
+* [http://www.ep.liu.se/ecp/076/048/ecp12076048.pdf A Modelica Library for Industrial Control Systems]
+* [https://github.com/dietmarw/IndustrialControlSystems A Modelica Library for Industrial Control Systems]
+* [https://github.com/modelica/PowerSystems A Modelica Library for Power Systems]
+* [http://www.inf.ethz.ch/personal/fcellier/Soft/Soft_index_engl.html Modelica libraries]
+
+= Courses =
+* [http://web.stanford.edu/class/archive/ee/ee392m/ee392m.1034/ Control Engineering Methods for Industry]
+
+= Bookmarks =
+* [http://www.aspentech.com/core/aspen-dmcplus.cfm Aspen DMCplus® - AspenTech] 
+* [http://www.engin.umich.edu/%7Ecre/ Chemical Reaction Engineering: Fogler & Gurmen] 
+* [http://www.cheric.org/education/control/ CHERIC | 교육 | 사이버실험실] 
+* [http://www.deepgroove1.com/cncmill.htm Cnc mill] 
+* [http://www.stanford.edu/class/ee392m/ EE392m Fault Diagnostics Systems] 
+* [http://www.aps.anl.gov/epics/ EPICS - Experimental Physics and Industrial Control System] 
+* [http://www.ethercat.org/en/publications.html EtherCAT Technology Group | Downloads] 
+* [http://www.tri-plc.com/trilogi.htm FREE: Ladder Logic Editor and Simulator for Windows.] 
+* [http://www.cadfamily.com/ http://www.cadfamily.com/] 
+* [http://people.clarkson.edu/%7Ewwilcox/Design/refhysys.htm HYSYS and UniSim] 
+* [http://www.atu.edu/academics/catalog-ozark/programs/indus_control_systems.html Industrial Control Systems] 
+* [http://sites.google.com/site/autom8all/industrial-control Industrial Control Systems - autom8all] 
+* [http://faculty.ksu.edu.sa/Emad.Ali/Pages/lab3desc.aspx lab3desc] 
+* [http://www.logiclab.hu/index.php LogicLab - Pneumatic workplace] 
+* [http://virtual.cvut.cz/odl/ Modeling and Simulation of Multidisciplinary Systems] 
+* [http://www.advantech.com.tw/products/16-channel-40-kHz-Multifunction-DAS-Card/mod_1-2MLI9J.aspx PCL-818LS - Industrial IO, Daq Board, Digital IO, Analog IO, Data Acquisition, Daq - Advantech] 
+* [http://prt.fernuni-hagen.de/pro/richodl/ RichODL Server University of Hagen] 
+* [http://openbookproject.net/books/socratic/sinst/ Socratic Instrumentation] 
+* [http://www.taigtools.com/ Taig Tools - Desktop Milling Machines and Lathes.] 
+* [http://www.ivt.ntnu.no/imt/courses/tmr2/ TMR2] 
+* [http://www.etherlab.org/en/what.php What is EtherLab]
+
+= BMS =
+* [http://www.lampsplus.com/products/Automatic-Dusk-to-Dawn-Light-Control__21995.html Automatic Dusk to Dawn Light Control | LampsPlus.com] 
+* [http://www.google.com/products/catalog?hl=en&client=firefox-a&q=lighting+control&cid=18248462172380564138&ei=D5XuS_K4N4L8NcmokOUK&sa=title&ved=0CCQQ8wIwBjgA#p Lamson Home Products XP60 Dusk to Dawn Photocell Light Control]
