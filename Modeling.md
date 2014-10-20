@@ -12,6 +12,9 @@
 * [Numerical Solution of Differential-Algebraic Equations](http://reference.wolfram.com/mathematica/tutorial/NDSolveDAE.html)
 * [A Combined Structural-Algebraic Approach for the Regularization of Coupled Systems of DAEs](http://www3.math.tu-berlin.de/preprints/files/SchS13_ppt.pdf)
 
+## Modelica
+* [OneModelica](http://www.onewind.de/OneModelica.html)
+
 ## Courses
 * [Fundamental Algorithms for System Modeling, Analysis, and Optimization](http://embedded.eecs.berkeley.edu/eecsx44/)
 
