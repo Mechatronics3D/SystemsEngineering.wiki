@@ -1,3 +1,5 @@
+# Companies
+* [Koneksys](http://www.koneksys.com/en-us/index.php)
+
 # Resources
 * [Guide to the Systems Engineering Body of Knowledge (SEBoK)](http://www.sebokwiki.org/wiki/Guide_to_the_Systems_Engineering_Body_of_Knowledge_(SEBoK))
-* [Koneksys](http://www.koneksys.com/en-us/index.php)
