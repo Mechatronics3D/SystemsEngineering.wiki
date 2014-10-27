@@ -115,3 +115,46 @@ Electric Cars
   [Westfield iRacer]: http://news.carjunky.com/alternative_fuel_vehicles/westfield-iracer-cdh868.shtml
   [Wrightspeed X1]: http://www.wrightspeed.com/x1.html
   [Zenn Cars]: http://www.zenncars.com/
+
+Truck
+=====
+
+-   [Smith Electric][]
+-   [Nemo][]
+
+Three Wheeler
+=============
+
+-   [Aptera][]
+-   [BugEv][]
+-   [FVT][]
+-   [Futurista][]
+-   [Green Vehicles][]
+-   [K-Way][]
+-   [Myers Motors][]
+-   [Optamotive][]
+-   [Persu][]
+-   [Peugeot HyMoion][]
+-   [Toyota iRoad][]
+-   [Tryckle][]
+-   [Twike][]
+    -   [TW4XP][]
+-   [ZAP][]
+
+  [Smith Electric]: http://www.smithelectric.com/products.aspx
+  [Nemo]: http://www.nev-nemo.com/Site/Home_Nemo.html
+  [Aptera]: http://www.aptera.com/
+  [BugEv]: http://www.bugev.net/
+  [FVT]: http://www.futurevehicletechnologies.com/
+  [Futurista]: http://www.futurista.biz/etv.html
+  [Green Vehicles]: http://www.greenvehicles.com/
+  [K-Way]: http://www.k-waymotus.com/
+  [Myers Motors]: http://www.myersmotors.com/
+  [Optamotive]: http://www.optamotive.com/
+  [Persu]: http://www.flytheroad.com/
+  [Peugeot HyMoion]: http://www.diseno-art.com/encyclopedia/concept_cars/peugeot_HYmotion3_evolution.html
+  [Toyota iRoad]: http://www.digitaljournal.com/article/345007
+  [Tryckle]: http://www.tryckle.com/
+  [Twike]: http://www.twike.com/
+  [TW4XP]: http://www.tw4xp.com/
+  [ZAP]: http://www.zapworld.com/
