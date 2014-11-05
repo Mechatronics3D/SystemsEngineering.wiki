@@ -30,6 +30,10 @@
 * [http://gazebosim.org/wiki/CloudSim CloudSim]
 * [http://wiki.ros.org/ ROS]
 
+= 3D Reconstruction =
+* [http://www.mathcomp.uni-heidelberg.de/index.php?id=190 Teaching computers 3D - Depth Imaging and 3D reconstruction]
+* [http://hci.iwr.uni-heidelberg.de/MIP/Software/ Heidelberg Collaboratory for Image eProcessing]
+
 = News =
 * [http://www.roboticsbusinessreview.com/ Robotics Business Review]
 
