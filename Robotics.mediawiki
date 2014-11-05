@@ -40,6 +40,7 @@
 = Companies =
 == Ontario ==
 * [http://www.clearpathrobotics.com/ Clearpath Robotics]
+* [http://www.avidbots.com/ Avidbots]
 * [http://www.aeryon.com/ Aeryon]
 * [http://www.2grobotics.com/ 2G Robotics]
 * [http://www.aemksystems.com/ AEMK Systems]
