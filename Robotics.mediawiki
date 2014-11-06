@@ -36,6 +36,9 @@
 
 = News =
 * [http://www.roboticsbusinessreview.com/ Robotics Business Review]
+* [http://www.therobotreport.com/ The Robot Report]
+* [http://www.roboticstomorrow.com/ Robotics Tomorrow]
+* [http://www.everything-robotic.com/ Everything Robotic]
 
 = Companies =
 == Ontario ==
