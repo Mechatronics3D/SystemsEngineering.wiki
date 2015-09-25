@@ -3,3 +3,6 @@
 * [http://www.autodiff.org/ AutoDiff]
 * [http://code.google.com/p/pyautodiff/ PyAutoDiff]
 * [http://www.cas.mcmaster.ca/~cs777/presentations/AD.pdf AD Presentation]
+
+= Plots =
+* [http://blog.ovidiuparvu.com/install-gnuplot-source-ubuntu-pc/ Installing gnuplot from source]
