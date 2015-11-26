@@ -14,6 +14,10 @@
 
 ## Modelica
 * [OneModelica](http://www.onewind.de/OneModelica.html)
+* Editors
+   * [Atom](https://atom.io/packages/language-modelica)
+   * [Notepad++](https://gist.github.com/dietmarw/3346903)
+
 
 ## Courses
 * [Fundamental Algorithms for System Modeling, Analysis, and Optimization](http://embedded.eecs.berkeley.edu/eecsx44/)
