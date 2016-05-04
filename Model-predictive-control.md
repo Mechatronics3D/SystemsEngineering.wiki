@@ -47,3 +47,6 @@
 * [Prashant Mhaskar - McMaster](http://chemeng.mcmaster.ca/faculty/prashant-mhaskar)
 * [Francesco Borelli - Berkeley](http://www.me.berkeley.edu/faculty/borrelli/)
 * [HD-MPC](http://www.ict-hd-mpc.eu/)
+
+# Examples
+* [Inverted pendulum on a cart](http://www.mathworks.com/help/mpc/examples/control-of-an-inverted-pendulum-on-a-cart.html?prodcode=MP&language=en)
