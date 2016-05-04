@@ -38,6 +38,7 @@
 * [MPC for Linear and Hybrid Systems](http://www.mpc.berkeley.edu/mpc-course-material)
 * [Model Predictive Control: Theory and Design](http://www.nobhillpublishing.com/)
 * [Model Predictive Control - Book](http://www.intechopen.com/books/model-predictive-control)
+* [Predictive Control with Constraints](http://www-control.eng.cam.ac.uk/jmm/mpcbook/mpcbook.html)
 
 # Theses and Dissertations
 * [Model-based predictive control using Modelica and open source components](http://www.diva-portal.org/smash/get/diva2:347985/FULLTEXT01.pdf)
