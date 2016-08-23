@@ -65,7 +65,9 @@
 = People =
 * [https://sites.google.com/site/mehdighasemi/ Mehdi Ghasemi]
 
-= Tools =
+= Numerical Optimization =
+
+== Tools for Convex Optimization ==
 * [http://www.stanford.edu/~boyd/cvx/ CVX]
 * [http://users.isy.liu.se/johanl/yalmip/ Yalmip]
 * [https://github.com/sedumi/sedumi SeDuMi]
@@ -74,3 +76,6 @@
 * [http://plato.asu.edu/ftp/sdplib.html Several SDP-codes on problems from SDPLIB]
 * [http://abel.ee.ucla.edu/cvxopt/ CVXOPT (Python)]
 * [http://cvxopt.org/ CVXOPT.org (Python)]
+
+== General Tools ==
+* [http://www.alglib.net/ ALGLIB]
