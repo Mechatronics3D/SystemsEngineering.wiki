@@ -76,6 +76,13 @@
 * [http://plato.asu.edu/ftp/sdplib.html Several SDP-codes on problems from SDPLIB]
 * [http://abel.ee.ucla.edu/cvxopt/ CVXOPT (Python)]
 * [http://cvxopt.org/ CVXOPT.org (Python)]
+* [http://www.juliaopt.org/ JuliaOpt]
 
 == General Tools ==
 * [http://www.alglib.net/ ALGLIB]
+
+== Benchmarks
+* [https://mintoc.de/index.php/Main_Page mintOC]
+
+== Communities
+* [http://www.mathopt.de/RESEARCH/ MATHOPT]
