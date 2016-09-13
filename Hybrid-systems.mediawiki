@@ -8,5 +8,8 @@
 * [[Piecewise Affine Systems ]]
 * [[Piecewise Polynomial Systems ]]
 
+= European Projects =
+* [http://ucocos.cs.kuleuven.be/ UCOCOS]
+
 = Tools =
 * [http://hyness.bu.edu/software/conPAS2.html conPAS2]
