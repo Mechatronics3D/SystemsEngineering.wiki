@@ -1,2 +1,5 @@
 = Courses =
 * [http://lall.stanford.edu/engr210a/ Stanford ENGR210a]
+
+= European Projects =
+* [https://sites.google.com/site/roccsys/ ROCCSYS]
