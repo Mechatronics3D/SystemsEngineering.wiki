@@ -17,3 +17,8 @@
 * [http://research.microsoft.com/en-us/um/people/sumitb/ Sumit Basu]
 * [http://www.cs.ubc.ca/~murphyk/ Kevin Murphy]
 * [http://wikicoursenote.com/wiki/Main_Page Ali Ghodsi]
+
+= Tools =
+* [http://deeplearning.net/software_links/ Software links]
+* [http://caffe.berkeleyvision.org/ Caffe]
+* [http://deeplearning.net/software/theano/ Theano]
