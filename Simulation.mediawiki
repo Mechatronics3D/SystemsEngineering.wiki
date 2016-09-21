@@ -1,3 +1,7 @@
+= Differential Algebraic Equations =
+* [https://github.com/pwl/DASSL.jl DASSL]
+* [http://computation.llnl.gov/projects/sundials/sundials-software SUNDIALS]
+
 = Bookmarks =
 * [http://dimsboiv.uqac.ca/Cours/C2012/8INF802_Hiv12/notes/11_Credible.pdf dimsboiv.uqac.ca/Cours/C2012/8INF802_Hiv12/notes/11_Credible.pdf] 
 * [http://www.agg.ethz.ch/research/physics_based_computer_animation ETH - Applied Geometry Group - Physics-Based Computer Animation] 
