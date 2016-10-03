@@ -4,6 +4,9 @@
 * [[ Vehicle Dynamics ]]
 * [[Race Cars]]
 
+= Benchmarks =
+* [http://cig.ees.kyushu-u.ac.jp/benchmark_JSAE_SICE/index_e.html JSAE-SICE benchmark problems]
+
 = News =
 * [http://bestsellingcarsblog.com/ Best Selling Cars]
 
