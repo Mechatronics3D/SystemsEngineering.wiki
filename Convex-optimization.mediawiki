@@ -78,6 +78,10 @@
 * [http://cvxopt.org/ CVXOPT.org (Python)]
 * [http://www.juliaopt.org/ JuliaOpt]
 
+== Nonsmooth Optimization ==
+* [http://napsu.karmitsa.fi/nsosoftware/ NSO Software]
+* [http://www.pyopt.org/reference/optimizers.html pyOpt]
+
 == General Tools ==
 * [http://www.alglib.net/ ALGLIB]
 
