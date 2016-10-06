@@ -3,6 +3,7 @@
 * [[Electric Vehicles]]
 * [[ Vehicle Dynamics ]]
 * [[Race Cars]]
+* [[Automotive Researchers]]
 
 = Benchmarks =
 * [http://cig.ees.kyushu-u.ac.jp/benchmark_JSAE_SICE/index_e.html JSAE-SICE benchmark problems]
