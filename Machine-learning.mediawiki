@@ -18,6 +18,9 @@
 * [http://www.cs.ubc.ca/~murphyk/ Kevin Murphy]
 * [http://wikicoursenote.com/wiki/Main_Page Ali Ghodsi]
 
+= Courses =
+* [https://people.orie.cornell.edu/mru8/orie4741/ ORIE 4741: Learning with Big Messy Data]
+
 = Tools =
 * [http://deeplearning.net/software_links/ Software links]
 * [http://caffe.berkeleyvision.org/ Caffe]
