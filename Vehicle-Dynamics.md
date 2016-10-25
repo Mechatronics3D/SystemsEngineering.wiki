@@ -9,3 +9,4 @@
 ## Tools
 * [Software for online vehicle verification](http://www6.in.tum.de/Main/SoftwareOnlineVehicleVerification)
 * [APEX](http://repository.upenn.edu/cgi/viewcontent.cgi?article=1098&context=mlab_papers)
+* [Autoware](https://github.com/CPFL/Autoware)
