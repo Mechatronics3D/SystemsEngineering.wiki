@@ -5,3 +5,7 @@
 
 ## People
 * [Toyota InfoTechnology Center](http://www.toyota-itc.com/en/publications/Current/index.html)
+
+## Tools
+* [Software for online vehicle verification](http://www6.in.tum.de/Main/SoftwareOnlineVehicleVerification)
+* [APEX](http://repository.upenn.edu/cgi/viewcontent.cgi?article=1098&context=mlab_papers)
