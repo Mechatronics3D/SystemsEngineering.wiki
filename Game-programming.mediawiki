@@ -20,6 +20,7 @@
 * [http://www.unrealengine.com/udk/ UDK]
 * [http://wiki.beyondunreal.com/External_UDK_tutorials UDK Tutorials]
 * [http://staffweb.worc.ac.uk/DrC/Courses%202011-12/COMP3132/JunesTutorials.htm Comp3132 UDK Tutorials]
+* [https://arxiv.org/pdf/1609.01326v1.pdf UnrealCV: Connecting Computer Vision to Unreal Engine]
 
 == Unity3D ==
 * [http://unity3d.com/ Unity3D]
