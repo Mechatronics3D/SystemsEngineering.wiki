@@ -13,6 +13,9 @@
 * [http://webdocs.cs.ualberta.ca/%7Egreiner/C-466/ CMPUT 466/551 Home Page]
 * [http://web.engr.illinois.edu/~khashab2/learn.html A summary of the algorithms]
 
+== Reinforcement Learning ==
+* [https://github.com/aikorea/awesome-rl A curated list of resources dedicated to reinforcement learning]
+
 = People =
 * [http://research.microsoft.com/en-us/um/people/sumitb/ Sumit Basu]
 * [http://www.cs.ubc.ca/~murphyk/ Kevin Murphy]
