@@ -3,6 +3,9 @@
 * [Learning based MPC](http://ieor.berkeley.edu/~aaswani/lbmpc.html)
 * [Economic and Distributed Model Predictive Control of Nonlinear Systems](http://pdclab.seas.ucla.edu/Publications/PhD_Dissertation/Mohsen_heidarinejad_PhD_Dissertation.pdf)
 
+# Embedded MPC
+* [SPM: Model Predictive Control](http://sigpromu.org/mpc/index.html)
+
 # Papers 
 * [Addressing the Myths of Model Predictive Control (MPC)](http://www.automation.com/automation-news/article/addressing-the-myths-of-model-predictive-control-mpc)
 * [Model Predictive Control: A Survey](http://portfolio.eng.usyd.edu.au/AMME4500/mpc_survey.pdf)
