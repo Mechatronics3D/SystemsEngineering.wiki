@@ -38,6 +38,8 @@
 
 == Numpy ==
 * [http://mathesaurus.sourceforge.net/matlab-numpy.html Numpy for MATLAB users]
+* [https://github.com/ContinuumIO/anaconda-issues/issues/720 Intel MKL FATAL ERROR]
+
 == SymPy ==
 * [http://nbviewer.ipython.org/github/jrjohansson/scientific-python-lectures/blob/master/Lecture-5-Sympy.ipynb SymPy tutorial]
 * [http://nbviewer.ipython.org/github/ipython/ipython/blob/master/examples/notebooks/SymPy%20Examples.ipynb SymPy Tutorial]
