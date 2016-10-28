@@ -36,6 +36,7 @@
 * [muAO-MPC](http://ifatwww.et.uni-magdeburg.de/syst/muAO-MPC/)
 * [qpOASES](http://set.kuleuven.be/optec/Software/qpOASES-OPTEC)
 * [CasADi](https://github.com/casadi/casadi/wiki)
+* [HPMPC](https://github.com/giaf/hpmpc)
 
 # Books
 * [MPC for Linear and Hybrid Systems](http://www.mpc.berkeley.edu/mpc-course-material)
