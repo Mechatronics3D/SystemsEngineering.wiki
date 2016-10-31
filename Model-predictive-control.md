@@ -47,6 +47,7 @@
 # Theses and Dissertations
 * [Model-based predictive control using Modelica and open source components](http://www.diva-portal.org/smash/get/diva2:347985/FULLTEXT01.pdf)
 * [Model Predictive Control of Hybrid Systems: Stability and Robustness](http://www.cs.ele.tue.nl/mlazar/mlazar_phdthesis.pdf)
+* [Nonlinear Model Predictive Control in JModelica.org](https://lup.lub.lu.se/student-papers/search/publication/7760729)
 
 # People
 * [Prashant Mhaskar - McMaster](http://chemeng.mcmaster.ca/faculty/prashant-mhaskar)
