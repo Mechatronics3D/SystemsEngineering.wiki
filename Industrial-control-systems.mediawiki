@@ -33,3 +33,6 @@
 = BMS =
 * [http://www.lampsplus.com/products/Automatic-Dusk-to-Dawn-Light-Control__21995.html Automatic Dusk to Dawn Light Control | LampsPlus.com] 
 * [http://www.google.com/products/catalog?hl=en&client=firefox-a&q=lighting+control&cid=18248462172380564138&ei=D5XuS_K4N4L8NcmokOUK&sa=title&ved=0CCQQ8wIwBjgA#p Lamson Home Products XP60 Dusk to Dawn Photocell Light Control]
+
+= Books =
+* [https://www.amazon.com/dp/3319282115/ Model-Reference Robust Tuning of PID Controllers (Advances in Industrial Control)]
