@@ -4,3 +4,4 @@
 
 = Safe code =
 * [http://ivorylang.org/ Ivory Language]
+* [http://smaccmpilot.org/ SMACCMPilot]
