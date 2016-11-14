@@ -28,6 +28,8 @@
 * [http://deeplearning.net/software_links/ Software links]
 * [http://caffe.berkeleyvision.org/ Caffe]
 * [http://deeplearning.net/software/theano/ Theano]
+* [http://scikit-learn.org/stable/ scikit-learn]
+* [http://orange.biolab.si/ Orange]
 
 = Robots =
 * [https://www.autonomous.ai/deep-learning-robot Deep learning robot]
