@@ -78,6 +78,7 @@
 * [http://cvxopt.org/ CVXOPT.org (Python)]
 * [http://www.juliaopt.org/ JuliaOpt]
 * [https://github.com/coin-or/COIN-OR-OptimizationSuite COIN OR Optimization Suite]
+* [http://fiordos.ethz.ch/dokuwiki/doku.php Fiordos]
 
 == Nonsmooth Optimization ==
 * [http://napsu.karmitsa.fi/nsosoftware/ NSO Software]
