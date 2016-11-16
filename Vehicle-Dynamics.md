@@ -18,6 +18,8 @@
 * [Wheego](http://wheego.net/nihao/)
 * [Polysync](https://polysync.io/)
 * [NVIDIA DRIVE PX 2](http://www.nvidia.ca/object/drive-px.html)
+   * [How Deep Learning Will Enable Self-Driving Cars ](https://www.youtube.com/watch?v=RhGFH5jndGY)
+
 
 ## Tools
 * [Software for online vehicle verification](http://www6.in.tum.de/Main/SoftwareOnlineVehicleVerification)
