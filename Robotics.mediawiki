@@ -30,6 +30,7 @@
 * [http://gazebosim.org/wiki/Gzweb Gzweb]
 * [http://gazebosim.org/wiki/CloudSim CloudSim]
 * [http://wiki.ros.org/ ROS]
+* [http://petercorke.com/Toolboxes.html Corke's Robotics Toolbox for MATLAB]
 
 = 3D Reconstruction =
 * [http://www.mathcomp.uni-heidelberg.de/index.php?id=190 Teaching computers 3D - Depth Imaging and 3D reconstruction]
