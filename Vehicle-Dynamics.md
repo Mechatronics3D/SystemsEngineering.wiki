@@ -4,8 +4,20 @@
 * [Stanford](http://driving.stanford.edu)
 * [AutoRally](https://autorally.github.io/)
 
+## Tests
+* [Footage of Ford Fusion Hybrid vehicles undergoing various tests as part of the company's goal to produce fully-autonomous vehicles by 2021.](https://www.youtube.com/watch?v=VWfdt0oCsJg)
+* [Kia has introduced the launch of a new sub-brand, ‘DRIVE WISE’, to encompass its future Advanced Driver Assistance Systems (ADAS). DRIVE WISE embodies Kia’s philosophy to realize intelligently safe vehicles featuring Kia’s latest and forthcoming ADAS technologies. Kia recently announced plans to manufacturer partially-autonomous cars by 2020, and aims to bring its first fully-autonomous vehicle to market by 2030.](https://www.youtube.com/watch?v=9-oS0iqo7X0)
+* [Self Racing Cars, May 28-29 2016](https://www.youtube.com/watch?v=tomJxZ5Rb2E)
+
 ## People
 * [Toyota InfoTechnology Center](http://www.toyota-itc.com/en/publications/Current/index.html)
+* [George Hotz on Comma.AI and the state of self-driving cars](https://www.youtube.com/watch?v=Hxoke1lDJ9w)
+
+## Companies
+* [Self Driving Cars](http://selfracingcars.com/)
+* [Wheego](http://wheego.net/nihao/)
+* [Polysync](https://polysync.io/)
+* [NVIDIA DRIVE PX 2](http://www.nvidia.ca/object/drive-px.html)
 
 ## Tools
 * [Software for online vehicle verification](http://www6.in.tum.de/Main/SoftwareOnlineVehicleVerification)
