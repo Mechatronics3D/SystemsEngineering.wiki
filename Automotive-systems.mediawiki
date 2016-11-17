@@ -1,7 +1,8 @@
 = Main Topics =
-* [[ Automotive Engine ]]
+* [[Embedded Software]]
+* [[Automotive Engine]]
 * [[Electric Vehicles]]
-* [[ Vehicle Dynamics ]]
+* [[Vehicle Dynamics]]
 * [[Race Cars]]
 * [[Automotive Researchers]]
 
