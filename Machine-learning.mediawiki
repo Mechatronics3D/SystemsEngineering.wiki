@@ -16,6 +16,9 @@
 == Reinforcement Learning ==
 * [https://github.com/aikorea/awesome-rl A curated list of resources dedicated to reinforcement learning]
 
+== Deep Learning ==
+* [http://deepdish.io/ Deep Dish]
+
 = People =
 * [http://research.microsoft.com/en-us/um/people/sumitb/ Sumit Basu]
 * [http://www.cs.ubc.ca/~murphyk/ Kevin Murphy]
