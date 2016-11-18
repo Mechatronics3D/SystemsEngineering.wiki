@@ -12,6 +12,7 @@
 * [http://www.intechopen.com/books/machine_learning Machine Learning | InTechOpen]
 * [http://webdocs.cs.ualberta.ca/%7Egreiner/C-466/ CMPUT 466/551 Home Page]
 * [http://web.engr.illinois.edu/~khashab2/learn.html A summary of the algorithms]
+* [http://fastml.com/ FastML]
 
 == Reinforcement Learning ==
 * [https://github.com/aikorea/awesome-rl A curated list of resources dedicated to reinforcement learning]
