@@ -19,6 +19,9 @@
 * [NVIDIA DRIVE PX 2](http://www.nvidia.ca/object/drive-px.html)
    * [How Deep Learning Will Enable Self-Driving Cars ](https://www.youtube.com/watch?v=RhGFH5jndGY)
 
+# Experiments
+* [Self-driving Car](http://www.socialledge.com/sjsu/index.php?title=Self-driving_Car)
+
 # Videos
 * [Footage of Ford Fusion Hybrid vehicles undergoing various tests as part of the company's goal to produce fully-autonomous vehicles by 2021.](https://www.youtube.com/watch?v=VWfdt0oCsJg)
 * [Kia has introduced the launch of a new sub-brand, ‘DRIVE WISE’, to encompass its future Advanced Driver Assistance Systems (ADAS). DRIVE WISE embodies Kia’s philosophy to realize intelligently safe vehicles featuring Kia’s latest and forthcoming ADAS technologies. Kia recently announced plans to manufacturer partially-autonomous cars by 2020, and aims to bring its first fully-autonomous vehicle to market by 2030.](https://www.youtube.com/watch?v=9-oS0iqo7X0)
