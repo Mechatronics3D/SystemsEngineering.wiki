@@ -1,6 +1,5 @@
 # Projects
 * [Deep Drive](http://deepdrive.io/)
-* [MOPED](https://moped.sics.se/wordpress/)
 * [Stanford](http://driving.stanford.edu)
 * [AutoRally](https://autorally.github.io/)
 * [OSCC](https://github.com/PolySync/OSCC)
@@ -21,6 +20,7 @@
 
 # Experiments
 * [Self-driving Car](http://www.socialledge.com/sjsu/index.php?title=Self-driving_Car)
+* [MOPED](https://moped.sics.se/wordpress/)
 
 # Videos
 * [Footage of Ford Fusion Hybrid vehicles undergoing various tests as part of the company's goal to produce fully-autonomous vehicles by 2021.](https://www.youtube.com/watch?v=VWfdt0oCsJg)
