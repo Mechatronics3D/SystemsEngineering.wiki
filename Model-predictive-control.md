@@ -56,5 +56,8 @@
 * [Saša V. Raković](http://www.sasa.v.rakovic.xyz/index.php?page=biosketch)
 * [Mazen Alamir](http://www.gipsa-lab.grenoble-inp.fr/~mazen.alamir/nmpc_biped.htm)
 
+# Presentations
+* [Mazen Alamir, talk semi-plenary, ECC 2014](http://www.mazenalamir.fr/home/images/talks/talk_semi_plenary_ECC_2014.pdf)
+
 # Examples
 * [Inverted pendulum on a cart](http://www.mathworks.com/help/mpc/examples/control-of-an-inverted-pendulum-on-a-cart.html?prodcode=MP&language=en)
