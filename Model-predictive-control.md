@@ -54,6 +54,7 @@
 * [Francesco Borelli - Berkeley](http://www.me.berkeley.edu/faculty/borrelli/)
 * [HD-MPC](http://www.ict-hd-mpc.eu/)
 * [Saša V. Raković](http://www.sasa.v.rakovic.xyz/index.php?page=biosketch)
+* [Mazen Alamir](http://www.gipsa-lab.grenoble-inp.fr/~mazen.alamir/nmpc_biped.htm)
 
 # Examples
 * [Inverted pendulum on a cart](http://www.mathworks.com/help/mpc/examples/control-of-an-inverted-pendulum-on-a-cart.html?prodcode=MP&language=en)
