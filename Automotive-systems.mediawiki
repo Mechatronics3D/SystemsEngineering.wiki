@@ -1,10 +1,11 @@
 = Main Topics =
-* [[Embedded Software]]
 * [[Automotive Engine]]
-* [[Electric Vehicles]]
-* [[Vehicle Dynamics]]
-* [[Race Cars]]
 * [[Automotive Researchers]]
+* [[Electric Vehicles]]
+* [[Embedded Software]]
+* [[Hybrid Electric Vehicles]]
+* [[Race Cars]]
+* [[Vehicle Dynamics]]
 
 = Benchmarks =
 * [http://cig.ees.kyushu-u.ac.jp/benchmark_JSAE_SICE/index_e.html JSAE-SICE benchmark problems]
