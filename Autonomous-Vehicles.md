@@ -8,6 +8,11 @@
 * [APEX](http://repository.upenn.edu/cgi/viewcontent.cgi?article=1098&context=mlab_papers)
 * [Autoware](https://github.com/CPFL/Autoware)
 
+## Open Source
+* [Self driving car by Udacity](https://github.com/udacity/self-driving-car)
+* [OSCC](https://github.com/PolySync/OSCC)
+* [comma.ai](https://github.com/commaai)
+
 # People
 * [George Hotz on Comma.AI and the state of self-driving cars](https://www.youtube.com/watch?v=Hxoke1lDJ9w)
 
