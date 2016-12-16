@@ -1,5 +1,6 @@
 # News
 * [The Future of Wind Turbines Is Enormous](http://www.citylab.com/tech/2016/12/how-large-can-wind-turbines-get/509678/)
+* [Three turbine manufacturers provide 75% of US wind capacity](https://cleantechnica.com/2016/12/06/three-turbine-manufacturers-provide-75-us-wind-capacity/)
 
 # Companies
 ## Turbine Manufacturers
