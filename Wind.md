@@ -20,6 +20,7 @@
 14. Dongfang
 15. Sinovel
 16. [Go Green Energy](https://www.gogreenenergyonline.com/wind-power.html)
+17. [Nils Ferber: Micro Wind Turbine](http://nilsferber.de/#/micro-wind-turbine/)
 
 ## Service Companies
 * [Borealis Wind: Rotor Blade De-icing Retrofit](http://www.borealiswind.com/)
