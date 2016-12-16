@@ -24,6 +24,7 @@
 
 ## Service Companies
 * [Borealis Wind: Rotor Blade De-icing Retrofit](http://www.borealiswind.com/)
+
 ## Iran
 * [Wind companies in Iran](http://www.iran-wind.com/wind-companies/)
 * [Sepanta](http://windmax.ir/)
