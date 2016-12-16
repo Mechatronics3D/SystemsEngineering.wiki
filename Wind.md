@@ -4,7 +4,7 @@
 # Companies
 ## Turbine Manufacturers
 1. Vestas
-2. Simens
+2. [Simens](http://www.siemens.com/global/en/home/markets/wind/turbines.html)
 3. Gold Wind
 4. GE
 5. Suzlon
