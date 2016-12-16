@@ -27,6 +27,7 @@
 
 ## Iran
 * [Wind companies in Iran](http://www.iran-wind.com/wind-companies/)
+* [Saba Niroo](http://www.sabaniroo.co.ir/far/index.asp)
 * [Sepanta](http://windmax.ir/)
 
 
