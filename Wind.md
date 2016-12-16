@@ -1,5 +1,5 @@
 # News
-* [Wind Battles Coal for Access to China’s Grid]()
+* [The Future of Wind Turbines Is Enormous](http://www.citylab.com/tech/2016/12/how-large-can-wind-turbines-get/509678/)
 
 # Companies
 ## Turbine Manufacturers
