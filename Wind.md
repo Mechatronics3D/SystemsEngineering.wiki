@@ -2,6 +2,23 @@
 * [Wind Battles Coal for Access to China’s Grid]()
 
 # Companies
+## Turbine Manufacturers
+1. Vestas
+2. Simens
+3. Gold Wind
+4. GE
+5. Suzlon
+6. Gamesa
+7. United Power
+8. Mywind
+9. XEMC
+10. Wind World India
+11. Alstom
+12. Sany Group
+13. Envision
+14. Dongfang
+15. Sinovel
+
 ## Iran
 * [Wind companies in Iran](http://www.iran-wind.com/wind-companies/)
 * [Sepanta](http://windmax.ir/)
