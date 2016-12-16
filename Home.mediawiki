@@ -28,6 +28,7 @@
 ** [[Automotive Systems]]
 ** [[Biological Systems]]
 ** [[Circuits]]
+** [[Energy]]
 ** [[Industrial Control Systems]]
 ** [[Robotics]]
 
