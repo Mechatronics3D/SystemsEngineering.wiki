@@ -1,3 +1,4 @@
-# Companies
-## Iran
-* [Sepanta](http://windmax.ir/)
+# Energy Sources
+* [Solar](Solar)
+* [Water](Water)
+* [Wind](Wind)
