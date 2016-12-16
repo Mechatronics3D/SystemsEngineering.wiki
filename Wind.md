@@ -1,3 +1,6 @@
+# News
+* [Wind Battles Coal for Access to China’s Grid]()
+
 # Companies
 ## Iran
 * [Wind companies in Iran](http://www.iran-wind.com/wind-companies/)
