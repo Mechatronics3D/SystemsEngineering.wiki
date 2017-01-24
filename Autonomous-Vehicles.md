@@ -16,6 +16,9 @@
 # People
 * [George Hotz on Comma.AI and the state of self-driving cars](https://www.youtube.com/watch?v=Hxoke1lDJ9w)
 
+# Formal verification
+* [Edge Case Research](https://vimeo.com/edgecase)
+
 # Companies
 * [Self Driving Cars](http://selfracingcars.com/)
 * [Wheego](http://wheego.net/nihao/)
