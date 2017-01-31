@@ -21,6 +21,7 @@
 
 # Formal verification
 * [Edge Case Research](https://vimeo.com/edgecase)
+* [Verifiable Autonomy](http://wordpress.csc.liv.ac.uk/va/)
 
 # Companies
 * [Self Driving Cars](http://selfracingcars.com/)
