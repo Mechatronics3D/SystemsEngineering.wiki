@@ -37,6 +37,7 @@
 ** [[Convex Optimization]]
 ** [[Computational Geometry]]
 ** [[Dynamic Systems]]
+** [[Formal Verification]]
 ** [[Hybrid Systems]]
 ** [[Machine Learning]]
 ** [[Modeling]]
