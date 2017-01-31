@@ -16,6 +16,9 @@
 # People
 * [George Hotz on Comma.AI and the state of self-driving cars](https://www.youtube.com/watch?v=Hxoke1lDJ9w)
 
+# Simulation
+* [Micro-Simulation Models](http://www.its.leeds.ac.uk/projects/smartest/append3d.html)
+
 # Formal verification
 * [Edge Case Research](https://vimeo.com/edgecase)
 
