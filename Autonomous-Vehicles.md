@@ -12,6 +12,8 @@
 * [Self driving car by Udacity](https://github.com/udacity/self-driving-car)
 * [OSCC](https://github.com/PolySync/OSCC)
 * [comma.ai](https://github.com/commaai)
+* [OpenDaVINCI](https://github.com/se-research/OpenDaVINCI)
+* [OpenDLV](http://www.opendlv.org/)
 
 # People
 * [George Hotz on Comma.AI and the state of self-driving cars](https://www.youtube.com/watch?v=Hxoke1lDJ9w)
