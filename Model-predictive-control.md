@@ -2,7 +2,10 @@
 * [Interval based MPC](http://hs.informatik.uni-oldenburg.de/swim2012/program/talks/005_swim2012_rauh_a.pdf)
 * [Learning based MPC](http://ieor.berkeley.edu/~aaswani/lbmpc.html)
 * [Economic and Distributed Model Predictive Control of Nonlinear Systems](http://pdclab.seas.ucla.edu/Publications/PhD_Dissertation/Mohsen_heidarinejad_PhD_Dissertation.pdf)
+
+# Simulation
 * [NEOS Server: State-of-the-Art Solvers for Numerical Optimization](https://neos-server.org/neos/)
+* [TISC suite](https://www.tlk-thermo.com/index.php/en/software-products/tisc-suite)
 
 # Embedded MPC
 * [SPM: Model Predictive Control](http://sigpromu.org/mpc/index.html)
