@@ -18,6 +18,9 @@
 # People
 * [George Hotz on Comma.AI and the state of self-driving cars](https://www.youtube.com/watch?v=Hxoke1lDJ9w)
 
+# Courses
+* [Self-driving cars - MIT](http://selfdrivingcars.mit.edu/)
+
 # Simulation
 * [Micro-Simulation Models](http://www.its.leeds.ac.uk/projects/smartest/append3d.html)
 
