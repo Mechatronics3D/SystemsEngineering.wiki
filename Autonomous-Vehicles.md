@@ -9,6 +9,7 @@
 * [Autoware](https://github.com/CPFL/Autoware)
 
 ## Open Source
+* [Apollo](http://apollo.auto/)
 * [Self driving car by Udacity](https://github.com/udacity/self-driving-car)
 * [OSCC](https://github.com/PolySync/OSCC)
 * [comma.ai](https://github.com/commaai)
