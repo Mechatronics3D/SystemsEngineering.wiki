@@ -21,6 +21,7 @@
 # Research
 * [Self-driving cars - MIT](http://selfdrivingcars.mit.edu/)
 * [DeepDriving](http://deepdriving.cs.princeton.edu/)
+* [Deep Learning at Oxford 2015](https://www.youtube.com/playlist?list=PLE6Wd9FR--EfW8dtjAuPoTuPcqmOV53Fu)
 
 # Simulation
 * [Micro-Simulation Models](http://www.its.leeds.ac.uk/projects/smartest/append3d.html)
