@@ -40,6 +40,7 @@
 * [NVIDIA DRIVE PX 2](http://www.nvidia.ca/object/drive-px.html)
    * [How Deep Learning Will Enable Self-Driving Cars ](https://www.youtube.com/watch?v=RhGFH5jndGY)
 * [Automated Driving with ROS at BMW ROSCon 2015 Hamburg Day 2](https://www.youtube.com/watch?v=z9WzHXfYqFI)
+* [Nauto](https://www.nauto.com)
 
 # Experiments
 * [Self-driving Car](http://www.socialledge.com/sjsu/index.php?title=Self-driving_Car)
