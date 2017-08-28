@@ -1,2 +1,3 @@
 # Software
 * [CVXPortfolio](https://cvxgrp.github.io/cvxportfolio/)
+* [Efficient frontier Markowitz portfolio optimization in Python using cvxopt](https://www.quantopian.com/posts/the-efficient-frontier-markowitz-portfolio-optimization-in-python-using-cvxopt)
