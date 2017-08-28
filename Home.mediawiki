@@ -29,6 +29,7 @@
 ** [[Biological Systems]]
 ** [[Circuits]]
 ** [[Energy]]
+** [[Finance]]
 ** [[Industrial Control Systems]]
 ** [[Robotics]]
 
