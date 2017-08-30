@@ -22,6 +22,7 @@
 * [HD_MPC Workshop](http://www.ict-hd-mpc.eu/workshop/HD-MPC_Workshop_Diehl.pdf)
 * [Data Predictive Control: Bridging Machine Learning and Controls for Volatile Energy Markets](https://www.youtube.com/watch?v=uox1wrF_Rjs)
 * [Real-Time Convex Optimization](https://www.youtube.com/watch?v=uhGMnT12zOg)
+* [Mazen Alamir, talk semi-plenary, ECC 2014](http://www.mazenalamir.fr/home/images/talks/talk_semi_plenary_ECC_2014.pdf)
 
 # Lectures
 * [Convex Optimization II: MPC - Stephen Boyd - Stanford](https://www.youtube.com/watch?v=1A734g96Npk)
@@ -63,9 +64,6 @@
 * [HD-MPC](http://www.ict-hd-mpc.eu/)
 * [Saša V. Raković](http://www.sasa.v.rakovic.xyz/index.php?page=biosketch)
 * [Mazen Alamir](http://www.gipsa-lab.grenoble-inp.fr/~mazen.alamir/nmpc_biped.htm)
-
-# Presentations
-* [Mazen Alamir, talk semi-plenary, ECC 2014](http://www.mazenalamir.fr/home/images/talks/talk_semi_plenary_ECC_2014.pdf)
 
 # Examples
 * [Inverted pendulum on a cart](http://www.mathworks.com/help/mpc/examples/control-of-an-inverted-pendulum-on-a-cart.html?prodcode=MP&language=en)
