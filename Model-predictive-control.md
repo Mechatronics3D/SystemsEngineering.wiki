@@ -41,6 +41,8 @@
 * [qpOASES](http://set.kuleuven.be/optec/Software/qpOASES-OPTEC)
 * [CasADi](https://github.com/casadi/casadi/wiki)
 * [HPMPC](https://github.com/giaf/hpmpc)
+* [MPC in R](https://github.com/rhalvgaard/MPCR)
+* [MPC CVX](https://github.com/rhalvgaard/MPCtoolboxCVX)
 
 # Books
 * [MPC for Linear and Hybrid Systems](http://www.mpc.berkeley.edu/mpc-course-material)
