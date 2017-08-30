@@ -20,6 +20,8 @@
 # Presentations
 * [Model Predictive Control: A History](http://www.sme.org/uploadedfiles/events/annual_conference/2012/qin-badgwell.pdf)
 * [HD_MPC Workshop](http://www.ict-hd-mpc.eu/workshop/HD-MPC_Workshop_Diehl.pdf)
+* [Data Predictive Control: Bridging Machine Learning and Controls for Volatile Energy Markets](https://www.youtube.com/watch?v=uox1wrF_Rjs)
+* [Real-Time Convex Optimization](https://www.youtube.com/watch?v=uhGMnT12zOg)
 
 # Lectures
 * [Convex Optimization II: MPC - Stephen Boyd - Stanford](https://www.youtube.com/watch?v=1A734g96Npk)
