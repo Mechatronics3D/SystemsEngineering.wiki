@@ -46,6 +46,8 @@
 * [HPMPC](https://github.com/giaf/hpmpc)
 * [MPC in R](https://github.com/rhalvgaard/MPCR)
 * [MPC CVX](https://github.com/rhalvgaard/MPCtoolboxCVX)
+* [MPCPy](https://github.com/lbl-srg/MPCPy)
+* [NLOptControl](https://github.com/JuliaMPC/NLOptControl.jl)
 
 # Books
 * [MPC for Linear and Hybrid Systems](http://www.mpc.berkeley.edu/mpc-course-material)
