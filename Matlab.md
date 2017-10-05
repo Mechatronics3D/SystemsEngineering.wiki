@@ -1,0 +1,6 @@
+# Simulink
+* [Simulink State Structure](http://www.mathworks.com/matlabcentral/fileexchange/4429-removing-simulinks-state-order-dependency-example-3/content/html/example3.html)
+* [Calling a Simulink Model in MATLAB](http://www.mathworks.com/help/simulink/slref/model_cmd.html)
+
+## S-Functions
+* [MEX config files for Microsoft Visual Studio 2017](https://gist.github.com/amroamroamro/ea4541d5621f3d62e67029e393e523a0)
