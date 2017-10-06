@@ -89,6 +89,17 @@
 
 == Benchmarks ==
 * [https://mintoc.de/index.php/Main_Page mintOC]
+* [http://www.ict-hd-mpc.eu/?page=benchmarks Hierarchical and distributed model predictive control 
+of large-scale systems]
+* [http://www.distributedmpc.net/wp-content/uploads/2014/03/tank_benchmark_description.pdf HD-MPC Four-Tank Plant Benchmark]
+* [http://www.mat.univie.ac.at/~neum/glopt/test.html Global Optimization Test Problems]
+* [http://plato.asu.edu/ftp/ampl-nlp.html AMPL-NLP Benchmark]
+* [http://plato.asu.edu/bench.html BENCHMARKS FOR OPTIMIZATION SOFTWARE]
+* [http://jkcray.maths.ul.ie/ms4327/DolanMor.pdf Benchmarking optimization software with performance
+profiles]
+* [http://www.mcs.anl.gov/~more/cops/cops3.pdf Benchmarking Optimization Software with COPS 3.0]
+* [http://coral.ie.lehigh.edu/~ted/files/talks/Benchmarking-CPAIOR10.pdf Benchmarking CPAIOR10]
+
 
 == Communities ==
 * [http://www.mathopt.de/RESEARCH/ MATHOPT]
