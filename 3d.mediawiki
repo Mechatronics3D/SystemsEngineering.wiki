@@ -45,6 +45,8 @@
 * [http://jeromeetienne.github.com/tquery/docs/ Class Index | tQuery library] 
 * [http://learningthreejs.com/blog/2012/06/05/3d-physics-with-three-js-and-physijs/ Learning Three.js: 3D Physics With Three.js and Physijs] 
 * [http://learningthreejs.com/ Learning Three.js]
+* [https://github.com/mauriciopoppe/Three.js-City Three.js-City]
+* [https://github.com/aarrietac/pycar_animator PyCar animator]
 
 == Printer ==
 * [http://www.shapeways.com/ Customize and create 3D printed products. Welcome to the Future of Stuff.] 
