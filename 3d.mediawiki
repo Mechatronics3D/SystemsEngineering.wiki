@@ -25,7 +25,7 @@
 * [http://staffweb.worc.ac.uk/DrC/Courses%202011-12/COMP3132/3132Home.htm New Page 1] 
 
 == Unity3D ==
-* [http://www.edy.es/dev/vehicle-physics/live-demo/ Edy’s Vehicle Physics live demo]
+* [http://www.edy.es/dev/vehicle-physics/demo/ Edy’s Vehicle Physics live demo]
 
 == WebGL ==
 * [http://html5gameengines.com/ HTML5 game engines – free directory of html5 game engines, frameworks and libraries] 
