@@ -13,6 +13,7 @@
 ## Open Source
 * [Apollo](http://apollo.auto/)
 * [Self driving car by Udacity](https://github.com/udacity/self-driving-car)
+* [Udacity Projects](https://github.com/philbort/udacity_self_driving_car)
 * [OSCC](https://github.com/PolySync/OSCC)
 * [comma.ai](https://github.com/commaai)
 * [OpenDaVINCI](https://github.com/se-research/OpenDaVINCI)
