@@ -48,6 +48,7 @@
 * [MPC CVX](https://github.com/rhalvgaard/MPCtoolboxCVX)
 * [MPCPy](https://github.com/lbl-srg/MPCPy)
 * [NLOptControl](https://github.com/JuliaMPC/NLOptControl.jl)
+* [VIATOC](https://sourceforge.net/projects/viatoc/)
 
 # Books
 * [MPC for Linear and Hybrid Systems](http://www.mpc.berkeley.edu/mpc-course-material)
