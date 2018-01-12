@@ -42,7 +42,7 @@
 * [jMPC](http://www.i2c2.aut.ac.nz/Resources/Software/jMPCToolbox.html)
 * [muAO-MPC](http://ifatwww.et.uni-magdeburg.de/syst/muAO-MPC/)
 * [qpOASES](http://set.kuleuven.be/optec/Software/qpOASES-OPTEC)
-* [CasADi](https://github.com/casadi/casadi/wiki)
+* [CasADi](http://casadi.org)
 * [HPMPC](https://github.com/giaf/hpmpc)
 * [MPC in R](https://github.com/rhalvgaard/MPCR)
 * [MPC CVX](https://github.com/rhalvgaard/MPCtoolboxCVX)
