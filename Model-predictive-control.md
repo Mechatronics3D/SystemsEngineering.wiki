@@ -39,6 +39,7 @@
 * [OnRAMP: Honeywell MPC controller for diesel engines](https://www.honeywellonramp.com/Pages/default.aspx)
 * [APmonitor](http://apmonitor.com/)
 * [ACADO](http://sourceforge.net/p/acado/wiki/Home/)
+* [ACADOS](https://github.com/acados/acados)
 * [jMPC](http://www.i2c2.aut.ac.nz/Resources/Software/jMPCToolbox.html)
 * [muAO-MPC](http://ifatwww.et.uni-magdeburg.de/syst/muAO-MPC/)
 * [qpOASES](http://set.kuleuven.be/optec/Software/qpOASES-OPTEC)
