@@ -9,6 +9,7 @@
 
 # Embedded MPC
 * [SPM: Model Predictive Control](http://sigpromu.org/mpc/index.html)
+* [Numerical Methods for Fast Nonlinear Model Predictive Control on Embedded Hardware](https://uma.ensta-paristech.fr/itn-sadco/talks/anoc2012/anoc2012_diehl.pdf)
 
 # Papers 
 * [Addressing the Myths of Model Predictive Control (MPC)](http://www.automation.com/automation-news/article/addressing-the-myths-of-model-predictive-control-mpc)
