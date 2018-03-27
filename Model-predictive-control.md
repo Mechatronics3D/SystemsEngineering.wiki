@@ -33,6 +33,7 @@
 * [Model Predictive Control - The University of Sheffield](https://itunes.apple.com/us/itunes-u/model-predictive-control-1/id868710181?mt=10)
 
 # Tools
+* [NMPC toolkit](https://github.com/SymbolicNMPC/NMPC-Toolkit)
 * [MPT Toolbox](http://control.ee.ethz.ch/~mpt/3/)
 * [MPC Toolbox](http://www.mathworks.com/help/mpc/index.html)
 * [MOBY-DIC Toolbox: MPC on FPGA](http://ncas.dibe.unige.it/software/MOBY-DIC_Toolbox/MOBY-DIC_Toolbox_Documentation/doc/html/index.html)
