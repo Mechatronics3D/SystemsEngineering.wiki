@@ -4,3 +4,4 @@
 * [http://www.maplesoft.com/support/help/Maple/view.aspx?path=efficiency Efficient Maple programming]
 * [http://www.mapleprimes.com/posts/41935-Maple-401 Maple 401]
 * [http://users.df.uba.ar/jakubi/maple.html Maple links]
+* [https://github.com/chintanp/maple-external-calling External Calling]
