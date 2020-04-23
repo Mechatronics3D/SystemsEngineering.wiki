@@ -81,6 +81,9 @@
 * [https://github.com/coin-or/COIN-OR-OptimizationSuite COIN OR Optimization Suite]
 * [http://fiordos.ethz.ch/dokuwiki/doku.php Fiordos]
 
+== Solvers ==
+* [https://osqp.org/ OSQP]
+
 == Mixed Integer Programming ==
 * [https://inverseproblem.co.nz/OPTI/ OPTI Toolbox]
 == Nonsmooth Optimization ==
