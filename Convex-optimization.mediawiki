@@ -31,12 +31,16 @@
 
 = Linear Matrix Inequality =
 * [http://www.stanford.edu/~boyd/lmibook Linear Matrix Inequalities in System and Control Theory]
+
 = Sum of Squares =
 * [http://math.usask.ca/~marshall/lbgp22.pdf Lower bounds for polynomials using geometric programming]
 * [http://math.usask.ca/~skuhlman/Thesis.pdf POLYNOMIAL OPTIMIZATION AND THE MOMENT PROBLEM]
 
 = Piecewise Affine Functions =
 * [http://www-verimag.imag.fr/~ray/technical_reports/minimizing_convex_functions.pdf An Approach to Direct Minimization of Convex Piecewise Linear Functions]
+
+= Graduated Non-Convexity
+* [https://lcaraffa.github.io/blog/posts/note-gnc.html Graduate non-convexity approach for robust fitting]
 
 = Resources =
 * [http://www.convexoptimization.com/ http://www.convexoptimization.com]
