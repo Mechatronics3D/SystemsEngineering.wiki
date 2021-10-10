@@ -2,6 +2,7 @@
 * [Interval based MPC](http://hs.informatik.uni-oldenburg.de/swim2012/program/talks/005_swim2012_rauh_a.pdf)
 * [Learning based MPC](http://ieor.berkeley.edu/~aaswani/lbmpc.html)
 * [Economic and Distributed Model Predictive Control of Nonlinear Systems](http://pdclab.seas.ucla.edu/Publications/PhD_Dissertation/Mohsen_heidarinejad_PhD_Dissertation.pdf)
+* [MPC and MHE implementation in Matlab using Casadi | Part 1](https://youtu.be/RrnkPrcpyEA)
 
 # Simulation
 * [NEOS Server: State-of-the-Art Solvers for Numerical Optimization](https://neos-server.org/neos/)
