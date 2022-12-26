@@ -70,6 +70,7 @@
 = People =
 * [https://sites.google.com/site/mehdighasemi/ Mehdi Ghasemi]
 * [http://aaa.princeton.edu/ Amir Ali Ahmadi]
+* [https://bachirelkhadir.com/ Bachir El Khadir]
 
 = Numerical Optimization =
 
