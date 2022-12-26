@@ -69,6 +69,7 @@
 
 = People =
 * [https://sites.google.com/site/mehdighasemi/ Mehdi Ghasemi]
+* [http://aaa.princeton.edu/ Amir Ali Ahmadi]
 
 = Numerical Optimization =
 
